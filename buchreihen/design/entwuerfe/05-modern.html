@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Modern, serifenlos</title>
+<style>
+@font-face{font-family:Cormorant;src:url(../fonts/CormorantGaramond-500.ttf);font-weight:400}
+@font-face{font-family:Cormorant;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:Cormorant;src:url(../fonts/CormorantGaramond-700.ttf);font-weight:700}
+@font-face{font-family:Cormorant;src:url(../fonts/CormorantGaramond-500i.ttf);font-style:italic}
+@font-face{font-family:Garamond;src:url(../fonts/EBGaramond-400.ttf);font-weight:400}
+@font-face{font-family:Garamond;src:url(../fonts/EBGaramond-500.ttf);font-weight:500}
+@font-face{font-family:Garamond;src:url(../fonts/EBGaramond-600.ttf);font-weight:600}
+@font-face{font-family:Garamond;src:url(../fonts/EBGaramond-700.ttf);font-weight:700}
+@font-face{font-family:Garamond;src:url(../fonts/EBGaramond-400i.ttf);font-style:italic}
+@font-face{font-family:Mushaf;src:url(../fonts/AmiriQuran-400.ttf)}
+@page{size:148mm 210mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--g:#0f4a35;--g2:#1d5c43;--gh:#edf3ef;--gl:#bfd5c7;--txt:#1d1d1b}
+body{font-family:Garamond,serif;color:var(--txt);font-size:10.2pt;line-height:1.38;
+ font-variant-numeric:oldstyle-nums;hyphens:auto;-webkit-print-color-adjust:exact}
+.page{width:148mm;height:210mm;position:relative;overflow:hidden;break-after:page;background:#fff}
+.ar,.arz,.ar-in{font-family:Mushaf;direction:rtl;font-variant-numeric:normal}
+.ar-in{font-size:1.15em}
+.cover{display:flex;flex-direction:column;align-items:center;text-align:center}
+.cover h1{font-family:Cormorant;font-weight:600}
+.cover .saw,.saw{font-family:Mushaf;font-size:.8em}
+.cover h1{hyphens:none}
+.cover .ar{padding-bottom:2.5mm}
+.innen .kopf{position:absolute;top:8mm;left:14mm;right:14mm;display:flex;justify-content:space-between;
+ font-family:Cormorant;font-size:8.5pt;letter-spacing:.06em;color:var(--g2)}
+.innen .fuss{position:absolute;bottom:7mm;left:0;right:0;text-align:center;font-family:Cormorant;font-size:9pt;color:var(--g2)}
+.innen .inhalt{position:absolute;top:15mm;left:14mm;right:14mm;bottom:14mm;text-align:justify}
+p{margin:0 0 1.6mm}
+.kap{text-align:center;margin-bottom:3mm}
+.kap .nr{font-family:Cormorant;font-size:9pt;letter-spacing:.2em;text-transform:uppercase;color:var(--g2)}
+.kap h1{font-family:Cormorant;font-weight:600;font-size:21pt;line-height:1.05;color:var(--g);margin:1mm 0}
+.kap .ar{font-size:15pt;color:var(--g2);line-height:1.6}
+.kap .q{font-style:italic;font-size:8.5pt;color:#555}
+h2{font-family:Cormorant;font-weight:700;font-size:13pt;color:var(--g);margin:2.6mm 0 1.2mm;break-after:avoid}
+h2 .n{margin-right:1.5mm}
+.lp{font-weight:600;color:var(--g2);font-size:.92em;margin-right:.8mm}
+.formel{text-align:center;margin:1.5mm 0 2mm}
+.formel .arz{display:block;font-size:20pt;color:var(--g);line-height:1.4}
+.formel .um{font-style:italic;font-size:9.5pt}
+.formel .de{font-size:9.5pt;color:#444}
+.box{break-inside:avoid;margin:2.2mm 0;padding:2.2mm 3.2mm 2mm}
+.box .lab{font-family:Cormorant;font-weight:700;font-size:8.5pt;letter-spacing:.16em;text-transform:uppercase;color:var(--g2);margin-bottom:.8mm}
+.box .arz{text-align:center;font-size:13pt;line-height:1.75;color:var(--g);text-wrap:balance}
+.box .ue{font-style:italic;text-align:center;margin:.5mm 0}
+.box .qu{text-align:right;font-size:8pt;color:#555;font-style:italic}
+.box p:last-child{margin-bottom:0}
+.merke p{margin:0}
+.deko,.deko2,.deko3{display:none}
+
+body{font-family:Lato,sans-serif;font-size:9.4pt;line-height:1.42;font-variant-numeric:normal}
+.cover{align-items:flex-start;text-align:left;padding:16mm 14mm}
+.cover .deko{display:block;position:absolute;left:0;right:0;bottom:0;height:98mm;background:var(--g)}
+.cover .reihe{font-weight:700;font-size:8pt;letter-spacing:.25em;text-transform:uppercase;color:var(--g2)}
+.cover .ar{align-self:flex-end;font-size:40pt;color:var(--g);margin-top:16mm;line-height:1.4}
+.cover h1{font-family:Lato;font-weight:700;position:absolute;top:122mm;left:14mm;right:14mm;color:#fff;font-size:24pt;line-height:1.1}
+.cover .sub{position:absolute;top:156mm;left:14mm;right:20mm;color:#d4e5da;font-size:9.5pt}
+.cover .stufe{position:absolute;top:176mm;left:14mm;color:#fff;font-weight:700;font-size:9pt;letter-spacing:.12em;text-transform:uppercase;border:.3mm solid #fff;padding:1.4mm 3mm}
+.cover .verlag{position:absolute;right:14mm;bottom:12mm;color:#d4e5da;font-size:8pt}
+.innen .kopf{font-family:Lato;font-size:7.5pt;color:#777}
+.kap{text-align:left;display:grid;grid-template-columns:20mm 1fr;column-gap:3mm}
+.kap .nr{grid-row:1/4;font-family:Lato;font-weight:300;font-size:40pt;line-height:1;color:var(--g);letter-spacing:0}
+.kap .nr .w{display:none}.kap .nr .z::before{content:"0"}
+.kap h1{font-family:Lato;font-weight:700;font-size:16pt;margin:0}
+.kap .ar{text-align:left;font-size:13pt;line-height:1.5}
+.kap .q{grid-column:2;font-size:7.5pt}
+h2{font-family:Lato;font-size:10.5pt;font-weight:700}
+h2 .n{display:inline-block;width:5mm;height:5mm;border-radius:50%;background:var(--g);color:#fff;text-align:center;font-size:8pt;line-height:5mm;vertical-align:1px}
+.box .lab{font-family:Lato;font-size:7pt}
+.lp{font-size:.85em}
+.beleg{border-left:1mm solid var(--g);background:#f4f7f5}
+.box .ue{font-style:normal}
+.merke{background:var(--g);color:#fff}.merke .lab{color:#bfe0cb}
+</style></head><body>
+<div class="page cover">
+ <div class="deko"></div><div class="deko2"></div><div class="deko3"></div>
+ <div class="reihe">Fiqh des Gebets</div>
+ <div class="ar">صِفَةُ صَلَاةِ النَّبِيِّ ﷺ</div>
+ <h1>Das Gebet des Propheten <span class="saw">ﷺ</span></h1>
+ <div class="sub">nach der Beschreibung von Šayḫ al-Albānī <span class="ar-in">رحمه الله</span></div>
+ <div class="stufe">Oberstufe · Klasse 5–6</div>
+ <div class="verlag">DEEN Bildungszentrum e.V.</div>
+</div>
+
+<div class="page innen">
+ <div class="deko"></div><div class="deko2"></div><div class="deko3"></div>
+ <div class="kopf"><span>Das Gebet des Propheten <span class="saw">ﷺ</span></span><span>Oberstufe · Klasse 5–6</span></div>
+ <div class="inhalt">
+  <header class="kap">
+   <div class="nr"><span class="w">Kapitel</span> <span class="z">4</span></div>
+   <h1>Absicht und Takbīr</h1>
+   <div class="ar">النِّيَّةُ وَالتَّكْبِيرُ</div>
+   <div class="q">al-Albānī, Talḫīṣ Ṣifat aṣ-Ṣalāh · Lehrpunkte 28–32</div>
+  </header>
+  <h2><span class="n">A</span>Die Absicht (an-Niyya)</h2>
+  <p><span class="lp">(28)</span>Wer beten will, muss im Herzen die Absicht haben, <b>dieses bestimmte Gebet</b> zu verrichten. Sie mit der Zunge laut auszusprechen, ist eine Neuerung, die der Sunna widerspricht. Grundlage ist der Hadith <span class="ar-in">إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ</span> – „Die Taten sind nur entsprechend den Absichten“ (al-Buḫārī 1, Muslim 1907).</p>
+  <h2><span class="n">B</span>Der Takbīr</h2>
+  <p><span class="lp">(29)</span>Der Betende beginnt das Gebet mit der Aussage „Allāhu akbar“. <b>Dies ist eine Säule.</b></p>
+  <div class="formel"><span class="arz">اللهُ أَكْبَرُ</span><span class="um">Allāhu akbar</span> · <span class="de">„Allah ist größer.“</span></div>
+  <div class="box beleg"><div class="lab">Beleg</div>
+   <div class="arz">مِفْتَاحُ الصَّلَاةِ الطُّهُورُ، وَتَحْرِيمُهَا التَّكْبِيرُ، وَتَحْلِيلُهَا التَّسْلِيمُ</div>
+   <p class="ue">„Der Schlüssel zum Gebet ist die Reinigung; in das Gebet tritt man mit dem Takbīr ein und verlässt es mit dem Taslīm.“</p>
+   <div class="qu">Abū Dāwūd 61 · at-Tirmiḏī 3 · Ibn Māǧah 275</div></div>
+  <p>Das Wort <span class="ar-in">تَحْرِيمُهَا</span> zeigt: Erst mit dem Takbīr tritt man in das Gebet ein. <span class="lp">(30)</span>Seine Stimme erhebt er dabei nur, wenn er Imam ist. <span class="lp">(31)</span>Der Muʾaḏḏin darf den Takbīr des Imams laut wiederholen, wenn es nötig ist. <span class="lp">(32)</span>Wer dem Imam folgt, spricht den Takbīr erst, nachdem der Imam ihn beendet hat.</p>
+  <div class="box merke"><div class="lab">Merke</div><p>Die Absicht ist im Herzen, nicht auf der Zunge. Der Takbīr „Allāhu akbar“ ist eine Säule: ohne ihn kein Gebet.</p></div>
+ </div>
+ <div class="fuss">27</div>
+</div>
+</body></html>

@@ -1,0 +1,38 @@
+/* Oberstufe Kl. 5–6 · Entwurf 2 „Grünes Band“ */
+@page { margin: 15mm 0 14mm 0; }
+@page cover { margin: 0; }
+@page :left  { @top-left  { padding-left: 13mm; } }
+@page :right { @top-right { padding-right: 13mm; } }
+body { padding: 0 13mm; }
+
+/* Cover */
+.cover { margin: 0 -13mm; justify-content: flex-start; padding-top: 20mm; }
+.cover .deko { display: block; position: absolute; left: 0; right: 0; top: 62mm; height: 62mm; background: var(--gruen-tief); }
+.cover .deko3 { display: block; position: absolute; left: 14mm; right: 14mm; top: 66mm; height: 54mm;
+  border-top: .25mm solid rgba(255,255,255,.4); border-bottom: .25mm solid rgba(255,255,255,.4); }
+.cover .reihe { margin-top: 8mm; font-family: "Schrift"; letter-spacing: .3em; text-transform: uppercase; font-size: 9.5pt; color: var(--gruen); }
+.cover .titel-ar { position: absolute; top: 62mm; height: 62mm; left: 0; right: 0; display: flex; align-items: center; justify-content: center;
+  font-size: 36pt; color: #fff; padding: 0; }
+.cover h1 { margin-top: 104mm; font-size: 20pt; font-weight: 700; color: var(--gruen-tief); padding: 0 15mm; }
+.cover .sub { font-style: italic; margin-top: 2mm; }
+.cover .stufe { margin-top: 5mm; font-family: "Schrift"; font-weight: 700; font-size: 10pt; letter-spacing: .2em; text-transform: uppercase; color: var(--gruen); }
+.cover .verlag { position: absolute; bottom: 12mm; font-family: "Schrift"; font-size: 9.5pt; letter-spacing: .08em; color: #555; }
+
+/* Kapitelkopf als grünes Band über die ganze Breite */
+.kapitel-kopf { margin: 0 -13mm 3.5mm; padding: 5mm 13mm 4.5mm; background: var(--gruen-tief); color: #fff; }
+.kapitel-kopf .nr { color: #cfe0d5; }
+.kapitel-kopf h1 { color: #fff; }
+.kapitel-kopf .ar-titel { color: #e4efe8; }
+.kapitel-kopf .quelle { color: #cfe0d5; }
+
+h2 { display: block; border-left: 1.2mm solid var(--gruen-tief); padding-left: 2mm; }
+h2::after { display: none; }
+h2 .nr { color: var(--gruen); margin-right: 1.5mm; }
+
+.beleg { border-left: none; border-radius: 0; }
+.merke, .heft { background: var(--gruen-tief); color: #fff; border: none; border-radius: 0; }
+.merke > .label, .heft > .label { color: #cfe0d5; }
+.merke b, .heft b, .heft .titel { color: #fff; }
+.merke li::marker, .heft li::marker { color: #cfe0d5; }
+.ikhtilaf { border-radius: 0; }
+.aufgaben, .hinweis { border-radius: 0; }
