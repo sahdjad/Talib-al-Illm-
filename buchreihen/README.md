@@ -8,7 +8,7 @@ Gesamtplan: Claude Doc „DBZ Buchreihen: Analyse und Strukturplan“.
 Je Stufe ein eigenes Thema auf gemeinsamer Basis (design/thema-*.css), alles grün-weiß: Oberstufe „Grünes Band“, Mittelstufe „Bogen“, Grundstufe „Seitenleiste mit Daumenregister“.
 
 - **Cover:** je Stufe nach Thema (Band, Mihrab-Bogen, Seitenleiste); arabischer Titel in Mushaf-Schrift
-- **Innen:** weißes Papier, Text und Überschriften in Source Sans 3 (klare Schulbuchschrift), Überschriften grün
+- **Innen:** weißes Papier, Text und Überschriften in Nunito (klare, runde Schulbuchschrift), Überschriften grün
 - **Arabisch:** durchgehend in Mushaf-Schrift (Amiri Quran), keine Computerschrift
 - **Kästen:** Beleg (hellgrün, Arabisch zentriert, Quelle rechts), Merke und Hefteintrag (Creme mit Goldrand), Meinungsverschiedenheit (weiß mit grüner Oberkante, nur Oberstufe), Aufgaben (weiß, grüner Rand), Wortschatz (Tabelle). Kästen brechen nie über eine Seite um.
 - **Stufen:** gleiche Gestaltung; die Grundstufe hat größere Schrift (12,5 pt statt 10,2 pt), linksbündig
@@ -20,7 +20,7 @@ Je Stufe ein eigenes Thema auf gemeinsamer Basis (design/thema-*.css), alles gr�
 buchreihen/
   design/dbz-buch.css      Designsystem (Seiten, Cover, Kästen, Schriften)
   design/thema-*.css      Stufen-Themen; design/entwuerfe/ die 10 Layout-Entwürfe
-  design/fonts/            Source Sans 3, Amiri, Amiri Quran (SIL Open Font License)
+  design/fonts/            Nunito, Amiri, Amiri Quran (SIL Open Font License)
   assets/                  Logo, Abbildungen je Reihe
   gebet/musterkapitel/     Musterkapitel in drei Stufen (HTML + PDF)
   build.cjs                baut alle HTML-Dateien zu PDF
