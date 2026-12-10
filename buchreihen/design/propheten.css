@@ -1,0 +1,132 @@
+/* ============================================================
+   Reihe „Propheten und Sira“ – Ergänzungen zum Designsystem
+   Schrift Nunito (vom Nutzer gewählt), neue Kastenarten:
+   Qurʾān, Sunna, Salaf, ʿAqīda, Manhaj, Israʾīliyyāt, an-Naǧǧār.
+   Weiterhin nur Grün und Weiß.
+   ============================================================ */
+
+@font-face { font-family: "Schrift"; src: url(fonts/Nunito-var.ttf); font-weight: 200 1000; font-style: normal; }
+@font-face { font-family: "Schrift"; src: url(fonts/Nunito-Italic-var.ttf); font-weight: 200 1000; font-style: italic; }
+@font-face { font-family: "Arabisch"; src: url(fonts/Amiri-400.ttf); }
+
+body { font-size: var(--grund); line-height: 1.4; }
+body.ober, body.mittel { --grund: 9.4pt; }
+b, strong { font-weight: 700; }
+.saw { font-family: "Mushaf", "Arabisch"; font-size: 1.05em; line-height: 1; }
+.as { font-family: "Mushaf", "Arabisch"; font-size: .9em; color: var(--gruen-mittel); white-space: nowrap; line-height: 1; }
+.ar-inline { line-height: 1; }
+
+/* Teil-Seiten (eigene Seite ohne Rand) */
+@page teil { margin: 0; @bottom-center { content: none; } @top-left { content: none; } @top-right { content: none; } }
+.teil { page: teil; break-before: page; break-after: page; width: 148mm; height: 209.5mm; overflow: hidden; display: flex; flex-direction: column;
+  justify-content: center; align-items: center; text-align: center; padding: 0 18mm; }
+.teil .tnr { font-weight: 700; font-size: 9pt; letter-spacing: .3em; text-transform: uppercase; color: var(--gruen-mittel); }
+.teil h1 { font-weight: 800; font-size: 24pt; color: var(--gruen-tief); margin: 3mm 0 2mm; line-height: 1.1; }
+.teil .tar { font-family: "Mushaf"; direction: rtl; font-size: 22pt; color: var(--gruen); line-height: 1.7; }
+.teil .tinhalt { margin-top: 2mm; font-size: 9pt; color: var(--grau); max-width: 100mm; line-height: 1.5; }
+.teil .linie { width: 30mm; border-top: .6mm solid var(--gruen-tief); margin: 4mm auto; }
+body.ober .teil { background: var(--gruen-tief); margin: 0 -13mm; }
+body.ober .teil .tnr { color: #cfe0d5; } body.ober .teil h1 { color: #fff; } body.ober .teil .tar { color: #e4efe8; }
+body.ober .teil .tinhalt { color: #cfe0d5; } body.ober .teil .linie { border-color: #cfe0d5; }
+body.mittel .teil { background: var(--gruen-tief); color: #fff; }
+body.mittel .teil .tnr, body.mittel .teil .tinhalt { color: #cfe0d5; } body.mittel .teil h1 { color: #fff; } body.mittel .teil .tar { color: #e4efe8; }
+body.mittel .teil .linie { border-color: #cfe0d5; }
+
+/* Kapitelkopf */
+.kapitel-kopf { break-before: page; }
+.kapitel-kopf h1 { font-weight: 800; }
+.kapitel-kopf .ar-titel { font-size: 15pt; }
+.erz::first-letter { font-weight: 800; float: left; font-size: 3em; line-height: .85; color: var(--gruen); padding: .6mm 1.4mm 0 0; }
+h2 { font-weight: 800; }
+h3 { font-weight: 800; }
+
+/* Belege: Qurʾān und Sunna */
+.kasten.koran, .kasten.sunna { background: var(--gruen-hell); }
+.kasten.koran > .label, .kasten.sunna > .label { color: var(--gruen-mittel); }
+.kasten .ar-zeile { font-family: "Mushaf"; direction: rtl; text-wrap: balance; text-align: center; font-size: 13pt; line-height: 1.8;
+  color: var(--gruen-tief); margin: .3mm 0 .8mm; }
+.kasten.sunna .ar-zeile { font-size: 12pt; line-height: 1.75; }
+.kasten .uebers { font-style: italic; text-align: center; margin: 0 0 .3mm; }
+.kasten .quelle { display: block; text-align: right; font-style: italic; font-size: 8pt; color: var(--grau); margin-top: .6mm; }
+body.ober .kasten.koran, body.ober .kasten.sunna { border-radius: 0; }
+body.mittel .kasten.koran, body.mittel .kasten.sunna { border-top: .5mm solid var(--gruen); border-radius: 6mm 6mm 0 0; }
+body.grund .kasten.koran, body.grund .kasten.sunna { border-left: 1mm solid var(--gruen-tief); border-radius: 0; }
+
+/* Worte der Salaf und Gelehrten */
+.kasten.salaf { background: #fff; border-left: .5mm solid var(--gruen); border-right: .5mm solid var(--gruen); border-radius: 0; padding-left: 4mm; padding-right: 4mm; }
+.kasten.salaf > .label { color: var(--gruen); }
+.kasten.salaf p { font-style: italic; }
+.kasten.salaf .ar-zeile { font-size: 11.5pt; line-height: 1.7; }
+
+/* ʿAqīda: tiefgrün, Manhaj: weiß mit grünem Rahmen */
+.kasten.aqida { background: var(--gruen-tief); color: #fff; border-radius: 0; }
+.kasten.aqida > .label { color: #cfe0d5; }
+.kasten.aqida b { color: #fff; }
+.kasten.aqida .as, .kasten.aqida .saw { color: #fff; }
+.kasten.aqida li::marker { color: #cfe0d5; }
+.kasten.manhaj { background: #fff; border: .45mm solid var(--gruen-tief); border-radius: 0; }
+.kasten.manhaj > .label { color: var(--gruen-tief); }
+.kasten.aqida ul, .kasten.manhaj ul, .kasten.merke ul { margin: 0; padding-left: 4mm; }
+.kasten.aqida li, .kasten.manhaj li { margin-bottom: .4mm; }
+.kasten > .label .sym { display: inline-block; width: 2.6mm; height: 2.6mm; margin-right: 1.2mm; vertical-align: -.25mm;
+  border: .35mm solid currentColor; transform: rotate(45deg) scale(.8); }
+
+/* Israʾīliyyāt */
+.kasten.isr { background: #fff; border: .4mm dashed var(--gruen-mittel); border-radius: 0; }
+.kasten.isr > .label { color: var(--gruen-mittel); }
+.kasten.isr .bewertung { font-size: .92em; border-top: .3pt solid var(--gruen-linie); padding-top: 1mm; margin-top: 1mm; }
+.kasten.isr .bewertung::before { content: "Bewertung: "; font-weight: 800; color: var(--gruen); }
+
+/* Platzhalter an-Naǧǧār */
+.kasten.najjar { background: #fff; border: .3mm dotted var(--grau); border-radius: 0; font-size: .9em; color: var(--grau); padding: 1.3mm 2.5mm; }
+.kasten.najjar > .label { color: var(--grau); }
+
+/* Merke in allen Stufen hell */
+.kasten.merke { background: var(--creme); color: var(--text); border: .5pt solid var(--gruen-linie); }
+.kasten.merke > .label { color: var(--gruen); }
+.kasten.merke b { color: var(--gruen-tief); }
+.kasten.merke li::marker { color: var(--gruen); }
+
+/* Ikhtilāf */
+.ikhtilaf td:first-child { white-space: normal; width: 30%; }
+
+/* Aufgaben */
+.aufgaben ol { padding-left: 4.5mm; }
+.aufgaben li { margin-bottom: 1mm; }
+
+/* Zeitleiste / Stammbaum */
+.zeitleiste { break-inside: avoid; display: grid; grid-template-columns: 20mm 1fr; gap: .6mm 2.5mm; margin: 2mm 0; font-size: .93em; }
+.zeitleiste .j { font-weight: 800; color: var(--gruen); text-align: right; border-right: .5mm solid var(--gruen-linie); padding-right: 2mm; }
+
+/* Inhaltsverzeichnis */
+.inhalt { break-after: page; }
+.inhalt h1 { font-weight: 800; color: var(--gruen); font-size: 16pt; margin: 0 0 3mm; }
+.inhalt .tz { font-weight: 800; color: var(--gruen-tief); margin-top: 2.2mm; text-transform: uppercase; letter-spacing: .12em; font-size: 8pt; }
+.inhalt .z { display: flex; gap: 2mm; align-items: baseline; padding: .35mm 0; border-bottom: .3pt dotted var(--gruen-linie); }
+.inhalt .z .n { width: 6mm; color: var(--gruen-mittel); font-weight: 800; }
+.inhalt .z .t { flex: 1; }
+.inhalt .z .s { font-weight: 700; color: var(--gruen); }
+body.grund .inhalt .z { padding: .9mm 0; }
+
+/* Vorwort, Legende */
+.legende { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 2.5mm; }
+.legende .kasten { margin: 0; font-size: .9em; }
+.titelei { text-align: center; }
+.impressum { font-size: 8pt; color: var(--grau); line-height: 1.45; }
+
+/* Bilder */
+.bild { break-inside: avoid; margin: 2mm 0; text-align: center; }
+.bild img { width: 100%; display: block; border-radius: 0; }
+.bild.halb img { width: 62%; margin: 0 auto; }
+.bild .cap { font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; color: var(--gruen-mittel); margin-top: .8mm; }
+
+/* Grundstufe: größere Schrift, Fragen am Kapitelende */
+body.grund { --grund: 12pt; line-height: 1.5; }
+body.grund p { margin-bottom: .55em; }
+body.grund .kasten.koran .ar-zeile { font-size: 15pt; }
+body.grund .erz::first-letter { font-size: 2.6em; }
+.fragen { break-inside: avoid; }
+
+/* Teil-Seiten: keine Kolumnentitel, auch nicht auf linken/rechten Seiten */
+@page teil:left  { @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }
+@page teil:right { @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }

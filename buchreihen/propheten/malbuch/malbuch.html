@@ -1,0 +1,402 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Die Geschichten der Propheten – Malbuch</title><style>
+@font-face { font-family: "Schrift"; src: url(../../design/fonts/Nunito-var.ttf); font-weight: 200 1000; }
+@font-face { font-family: "Mushaf"; src: url(../../design/fonts/AmiriQuran-400.ttf); }
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Schrift", "Mushaf"; color: #1b2a23; }
+.seite { width: 210mm; height: 296.5mm; padding: 14mm 16mm 12mm; position: relative; break-after: page; overflow: hidden; display: flex; flex-direction: column; }
+.seite::before { content: ""; position: absolute; inset: 7mm; border: 1.2mm solid #0c3a2b; border-radius: 6mm; }
+.seite::after { content: ""; position: absolute; inset: 9.5mm; border: .3mm solid #0c3a2b; border-radius: 4.5mm; }
+.seite > * { position: relative; z-index: 1; }
+.kopf { display: flex; align-items: center; gap: 5mm; margin-top: 2mm; }
+.kreis { width: 20mm; height: 20mm; border-radius: 50%; background: #0c3a2b; color: #fff; font: 800 26pt "Schrift"; display: flex; align-items: center; justify-content: center; flex: none; }
+.kopf h1 { font-size: 24pt; font-weight: 800; margin: 0; color: #0c3a2b; line-height: 1.1; }
+.kopf .klein { font-size: 9.5pt; letter-spacing: .15em; text-transform: uppercase; color: #3d6b56; font-weight: 700; }
+.ar { font-family: "Mushaf"; direction: rtl; text-align: center; font-size: 26pt; line-height: 1.8; color: #0c3a2b; margin: 1mm 0 0; }
+.bild { flex: none; height: 128mm; border: .5mm dashed #9bb8a8; border-radius: 4mm; margin: 1mm 4mm 0; padding: 5mm; position: relative; }
+.bild svg { width: 100%; height: 100%; }
+.text { font-size: 14.5pt; line-height: 1.45; margin: 4mm 4mm 0; }
+.frage { margin: 3mm 4mm 0; font-size: 12.5pt; font-weight: 700; color: #0c3a2b; display: flex; gap: 3mm; align-items: center; }
+
+.blase { position: absolute; background: #fff; border: .7mm solid #111; border-radius: 9mm; padding: 3mm 4.5mm; min-height: 18mm;
+  font-size: 13pt; font-weight: 700; line-height: 1.25; display: flex; align-items: center; justify-content: center; text-align: center; z-index: 2; }
+.blase.leer { min-height: 24mm; }
+.blase.leer::before { content: ""; position: absolute; left: 6mm; right: 6mm; top: 50%; border-bottom: .3mm dashed #888; }
+.blase::after { content: ""; position: absolute; bottom: -5.2mm; width: 8mm; height: 8mm; background: #fff; border-right: .7mm solid #111; border-bottom: .7mm solid #111; transform: skewX(30deg) rotate(45deg); }
+.blase.l::after { left: 8mm; } .blase.r::after { right: 8mm; transform: skewX(-30deg) rotate(45deg); }
+.blase.ol::after, .blase.or::after { bottom: auto; top: -5.2mm; transform: skewX(-30deg) rotate(225deg); }
+.blase.ol::after { left: 8mm; } .blase.or::after { right: 8mm; transform: skewX(30deg) rotate(225deg); }
+.schreib { flex: 1; min-height: 20mm; margin: 2mm 4mm 2mm; background: repeating-linear-gradient(to bottom, transparent 0 10.6mm, #6f8f80 10.6mm 10.9mm); }
+.schreib-l { margin: 3mm 4mm 0; font-size: 10pt; letter-spacing: .12em; text-transform: uppercase; color: #3d6b56; font-weight: 700; }
+.cover { background: #0c3a2b; color: #fff; justify-content: center; align-items: center; text-align: center; }
+.cover::before, .cover::after { border-color: #fff; }
+.cover .ar { color: #fff; font-size: 48pt; }
+.cover h1 { font-size: 40pt; font-weight: 800; margin: 0; line-height: 1.1; }
+.cover .sub { font-size: 17pt; margin-top: 4mm; }
+.cover .rahmen { width: 130mm; height: 95mm; border-radius: 65mm 65mm 4mm 4mm; margin: 10mm auto; padding: 8mm; background: #fff; }
+.cover .verlag { position: absolute; bottom: 18mm; left: 0; right: 0; font-size: 11pt; letter-spacing: .2em; text-transform: uppercase; }
+.feld { border-bottom: .4mm solid #0c3a2b; height: 12mm; margin: 2mm 0; }
+.liste { font-size: 14pt; line-height: 1.6; margin: 4mm 6mm 0; }
+</style></head><body><section class="seite cover">
+  <div class="ar">قَصَصُ الْأَنْبِيَاءِ</div>
+  <h1>Die Geschichten<br>der Propheten</h1>
+  <div class="sub">Mein Malbuch mit Sprechblasen</div>
+  <div class="rahmen"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M60,180 L340,180 L305,235 L95,235 Z"/>
+  <line x1="80" y1="205" x2="325" y2="205"/>
+  <rect x="130" y="130" width="140" height="50"/>
+  <polygon points="120,130 200,95 280,130"/>
+  <rect x="150" y="145" width="22" height="20"/><rect x="190" y="145" width="22" height="20"/><rect x="230" y="145" width="22" height="20"/>
+  <path transform="translate(175,85) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/><path transform="translate(205,78) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/>
+  <path d="M40,40 a20,14 0 0 1 38,-6 a22,16 0 0 1 40,6 a16,12 0 0 1 -6,22 h-66 a14,12 0 0 1 -6,-22 Z"/>
+  <path d="M290,30 a20,14 0 0 1 38,-6 a22,16 0 0 1 40,6 a16,12 0 0 1 -6,22 h-66 a14,12 0 0 1 -6,-22 Z"/>
+  <line x1="55" y1="70" x2="51" y2="82"/><line x1="75" y1="75" x2="71" y2="87"/><line x1="95" y1="68" x2="91" y2="80"/><line x1="305" y1="60" x2="301" y2="72"/><line x1="325" y1="66" x2="321" y2="78"/><line x1="345" y1="60" x2="341" y2="72"/><line x1="365" y1="66" x2="361" y2="78"/>
+  <path d="M0,240 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0"/><path d="M0,262 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0"/><path d="M0,284 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0"/>
+  <path d="M40,262 q8,-8 16,0 q-8,8 -16,0 Z M56,262 l8,-6 v12 Z"/>
+</svg></div>
+  <div class="sub" style="font-size:14pt">Dieses Malbuch gehört:</div>
+  <div style="width:110mm;margin:6mm auto 0;border-bottom:.5mm solid #fff;height:10mm"></div>
+  <div class="verlag">DEEN Bildungszentrum e.V.</div>
+</section>
+<section class="seite">
+  <div class="kopf"><div><div class="klein">Für Eltern und Lehrer</div><h1>So benutzt du dieses Malbuch</h1></div></div>
+  <p class="text">Dieses Malbuch begleitet die Reihe „Die Geschichten der Propheten“. Auf jeder Seite steht eine kurze Geschichte zum Vorlesen, ein Bild zum Ausmalen und eine Aufgabe.</p>
+  <p class="text">In den <b>Sprechblasen</b> sprechen nur Tiere und Dinge, zum Beispiel die Ameise, der Wiedehopf oder die Sonne. Leere Sprechblasen darf Ihr Kind selbst füllen: Was würde das Tier oder das Ding sagen?</p>
+  <p class="text">Die Propheten, ihre Familien und die Gefährten werden <b>nicht gezeichnet</b>. Aus Respekt vor ihnen zeigen wir nur die Orte, die Natur und die Tiere aus ihren Geschichten. Die Geschichten folgen dem Qurʾān und der authentischen Sunna, erzählt nach Ibn Kaṯīr.</p>
+  <p class="text">Sprechen Sie beim Malen über die Geschichte und fragen Sie: Was lernen wir daraus? Am Ende des Heftes gibt es eine Seite für die Lieblingsgeschichte und eine Urkunde.</p>
+  <div class="bild" style="flex:none;height:105mm;margin-top:8mm"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M190,280 C195,220 200,160 205,105 L218,105 C214,160 212,220 214,280 Z"/>
+  <line x1="192.0" y1="260" x2="214.0" y2="256"/><line x1="192.5" y1="240" x2="213.8" y2="236"/><line x1="193.0" y1="220" x2="213.6" y2="216"/><line x1="193.5" y1="200" x2="213.4" y2="196"/><line x1="194.0" y1="180" x2="213.2" y2="176"/><line x1="194.5" y1="160" x2="213.0" y2="156"/><line x1="195.0" y1="140" x2="212.8" y2="136"/><line x1="195.5" y1="120" x2="212.6" y2="116"/>
+  <path d="M210,105 C170,70 120,70 70,110 C120,95 160,95 210,105"/>
+  <path d="M210,105 C250,70 300,70 350,110 C300,95 260,95 210,105"/>
+  <path d="M210,105 C180,60 160,40 110,40 C150,55 180,75 210,105"/>
+  <path d="M210,105 C240,60 260,40 310,40 C270,55 240,75 210,105"/>
+  <path d="M210,105 C200,60 205,35 215,20 C215,50 214,80 210,105"/>
+  <ellipse cx="195" cy="118" rx="5" ry="7"/><ellipse cx="205" cy="124" rx="5" ry="7"/><ellipse cx="215" cy="120" rx="5" ry="7"/><ellipse cx="225" cy="116" rx="5" ry="7"/><ellipse cx="200" cy="132" rx="5" ry="7"/><ellipse cx="212" cy="134" rx="5" ry="7"/><ellipse cx="222" cy="128" rx="5" ry="7"/>
+  <path d="M0,240 C60,230 120,250 170,245"/>
+  <path d="M250,250 C300,240 350,260 400,250"/>
+  <path d="M0,275 C80,262 140,290 200,282 S330,262 400,276"/>
+  <path d="M10,260 q20,-8 40,0 t40,0 M290,268 q20,-8 40,0 t40,0"/>
+</svg></div>
+</section>
+<section class="seite">
+  <div class="kopf"><div class="kreis">1</div><div><div class="klein">Geschichte 1 von 15</div><h1>Allah erschafft Himmel und Erde</h1></div></div>
+  <div class="ar">خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="85" cy="75" r="32"/>
+  <line x1="129.0" y1="75.0" x2="143.0" y2="75.0"/><line x1="116.1" y1="106.1" x2="126.0" y2="116.0"/><line x1="85.0" y1="119.0" x2="85.0" y2="133.0"/><line x1="53.9" y1="106.1" x2="44.0" y2="116.0"/><line x1="41.0" y1="75.0" x2="27.0" y2="75.0"/><line x1="53.9" y1="43.9" x2="44.0" y2="34.0"/><line x1="85.0" y1="31.0" x2="85.0" y2="17.0"/><line x1="116.1" y1="43.9" x2="126.0" y2="34.0"/>
+  <path d="M327.2,36 A24,24 0 1 0 327.2,84 A18.72,18.72 0 1 1 327.2,36 Z"/>
+  <polygon points="250.0,31.0 252.4,36.7 258.6,37.2 253.9,41.3 255.3,47.3 250.0,44.0 244.7,47.3 246.1,41.3 241.4,37.2 247.6,36.7"/><polygon points="370.0,103.0 371.9,107.5 376.7,107.8 373.0,111.0 374.1,115.7 370.0,113.2 365.9,115.7 367.0,111.0 363.3,107.8 368.1,107.5"/><polygon points="200.0,79.0 201.6,82.8 205.7,83.1 202.6,85.8 203.5,89.9 200.0,87.7 196.5,89.9 197.4,85.8 194.3,83.1 198.4,82.8"/><polygon points="280.0,99.0 281.6,102.8 285.7,103.1 282.6,105.8 283.5,109.9 280.0,107.7 276.5,109.9 277.4,105.8 274.3,103.1 278.4,102.8"/>
+  <polyline points="0,230 70,150 120,200 190,120 270,215 320,165 400,230"/>
+  <polyline points="160,150 190,120 218,152"/>
+  <path d="M0,270 C80,250 160,285 240,265 S360,255 400,268"/>
+  <line x1="330" y1="268" x2="330" y2="232"/><circle cx="330" cy="215" r="20"/>
+  <line x1="60" y1="270" x2="60" y2="244"/><circle cx="60" cy="230" r="15"/>
+  <path d="M0,292 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0 q7.5,-6 15.0,0 t15.0,0"/>
+</svg><div class="blase l" style="left:32%;top:3%;width:50mm">Subḥāna llāh! Allah hat mich erschaffen.</div><div class="blase or leer" style="left:58%;top:38%;width:42mm"></div></div>
+  <p class="text">Allah hat die Sonne, den Mond, die Sterne, die Berge und das Meer erschaffen. Alles, was Er erschaffen hat, preist Ihn.</p>
+  <div class="frage">Was sagt der Mond? Schreib es in die leere Blase.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">2</div><div><div class="klein">Geschichte 2 von 15</div><h1>Die Arche von Nūḥ</h1></div></div>
+  <div class="ar">سَفِينَةُ نُوحٍ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M60,180 L340,180 L305,235 L95,235 Z"/>
+  <line x1="80" y1="205" x2="325" y2="205"/>
+  <rect x="130" y="130" width="140" height="50"/>
+  <polygon points="120,130 200,95 280,130"/>
+  <rect x="150" y="145" width="22" height="20"/><rect x="190" y="145" width="22" height="20"/><rect x="230" y="145" width="22" height="20"/>
+  <path transform="translate(175,85) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/><path transform="translate(205,78) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/>
+  <path d="M40,40 a20,14 0 0 1 38,-6 a22,16 0 0 1 40,6 a16,12 0 0 1 -6,22 h-66 a14,12 0 0 1 -6,-22 Z"/>
+  <path d="M290,30 a20,14 0 0 1 38,-6 a22,16 0 0 1 40,6 a16,12 0 0 1 -6,22 h-66 a14,12 0 0 1 -6,-22 Z"/>
+  <line x1="55" y1="70" x2="51" y2="82"/><line x1="75" y1="75" x2="71" y2="87"/><line x1="95" y1="68" x2="91" y2="80"/><line x1="305" y1="60" x2="301" y2="72"/><line x1="325" y1="66" x2="321" y2="78"/><line x1="345" y1="60" x2="341" y2="72"/><line x1="365" y1="66" x2="361" y2="78"/>
+  <path d="M0,240 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0"/><path d="M0,262 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0 q12.5,-12 25.0,0 t25.0,0"/><path d="M0,284 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0"/>
+  <path d="M40,262 q8,-8 16,0 q-8,8 -16,0 Z M56,262 l8,-6 v12 Z"/>
+</svg><div class="blase l" style="left:34%;top:0%;width:50mm">Wir sind sicher! Allah passt auf uns auf.</div></div>
+  <p class="text">Nūḥ baute auf Allahs Befehl ein großes Schiff. Von jedem Tier kam ein Paar mit. Die Wellen waren hoch wie Berge, aber die Arche war sicher.</p>
+  <div class="frage">Male noch mehr Tierpaare in die Arche.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">3</div><div><div class="klein">Geschichte 3 von 15</div><h1>Die Kamelstute des Propheten Ṣāliḥ</h1></div></div>
+  <div class="ar">نَاقَةُ صَالِحٍ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M0,150 L40,70 L90,60 L120,150 Z"/>
+  <path d="M30,150 v-28 a10,10 0 0 1 20,0 v28"/>
+  <path d="M75,150 v-38 a10,10 0 0 1 20,0 v38"/>
+  <path d="M120,150 L150,90 L190,100 L210,150"/>
+  <path d="M155,150 v-22 a8,8 0 0 1 16,0 v22"/>
+  <path d="M175,215 C175,170 205,150 225,175 C240,145 270,145 285,180 C300,180 312,175 318,160
+           L322,120 C322,110 330,105 340,108 L352,112 L350,122 L338,122 L335,170 C332,195 318,212 300,215 Z"/>
+  <path d="M340,108 l6,-8"/>
+  <circle cx="341" cy="114" r="1.6" fill="#111"/>
+  <path d="M182,215 L178,272 M200,215 L202,272 M280,215 L276,272 M298,213 L304,272"/>
+  <path d="M175,200 q-14,10 -10,30"/>
+  <path d="M0,275 C100,265 300,282 400,272"/>
+  <polygon points="370.0,32.0 372.1,37.1 377.6,37.5 373.4,41.1 374.7,46.5 370.0,43.6 365.3,46.5 366.6,41.1 362.4,37.5 367.9,37.1"/>
+  <circle cx="165" cy="40" r="18"/>
+</svg><div class="blase r leer" style="left:55%;top:2%;width:46mm"></div></div>
+  <p class="text">Das Volk Ṯamūd wohnte in Häusern aus Fels. Allah schenkte ihnen eine besondere Kamelstute als Zeichen. Ṣāliḥ sagte: Tut ihr nichts Böses!</p>
+  <div class="frage">Was würde die Kamelstute sagen? Schreib es in die Blase.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">4</div><div><div class="klein">Geschichte 4 von 15</div><h1>Das Feuer wird kühl</h1></div></div>
+  <div class="ar">يَا نَارُ كُونِي بَرْدًا وَسَلَامًا</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M200,40 C230,90 270,110 262,170 C258,205 235,225 200,228 C165,225 142,205 138,170 C132,125 168,110 172,70 C185,95 192,100 200,40 Z"/>
+  <path d="M200,110 C215,140 232,150 228,182 C225,200 214,210 200,210 C186,210 175,200 172,182 C170,160 190,150 200,110 Z"/>
+  <path d="M120,248 L280,222 M120,222 L280,248"/>
+  <path d="M40,270 C120,258 280,280 380,266"/>
+  <g transform="translate(60,200)"><circle r="7"/><circle cx="0" cy="-12" r="6"/><circle cx="11" cy="-4" r="6"/><circle cx="7" cy="9" r="6"/><circle cx="-7" cy="9" r="6"/><circle cx="-11" cy="-4" r="6"/><line x1="0" y1="15" x2="0" y2="40"/><path d="M0,30 q-10,-8 -14,-2 q6,8 14,2"/></g><g transform="translate(105,225)"><circle r="7"/><circle cx="0" cy="-12" r="6"/><circle cx="11" cy="-4" r="6"/><circle cx="7" cy="9" r="6"/><circle cx="-7" cy="9" r="6"/><circle cx="-11" cy="-4" r="6"/><line x1="0" y1="15" x2="0" y2="40"/><path d="M0,30 q-10,-8 -14,-2 q6,8 14,2"/></g><g transform="translate(300,222)"><circle r="7"/><circle cx="0" cy="-12" r="6"/><circle cx="11" cy="-4" r="6"/><circle cx="7" cy="9" r="6"/><circle cx="-7" cy="9" r="6"/><circle cx="-11" cy="-4" r="6"/><line x1="0" y1="15" x2="0" y2="40"/><path d="M0,30 q-10,-8 -14,-2 q6,8 14,2"/></g><g transform="translate(345,198)"><circle r="7"/><circle cx="0" cy="-12" r="6"/><circle cx="11" cy="-4" r="6"/><circle cx="7" cy="9" r="6"/><circle cx="-7" cy="9" r="6"/><circle cx="-11" cy="-4" r="6"/><line x1="0" y1="15" x2="0" y2="40"/><path d="M0,30 q-10,-8 -14,-2 q6,8 14,2"/></g>
+  <path transform="translate(40,120)" d="M0,0 q10,-14 20,0 q-10,14 -20,0 Z"/><path transform="translate(320,110)" d="M0,0 q10,-14 20,0 q-10,14 -20,0 Z"/><path transform="translate(350,150)" d="M0,0 q10,-14 20,0 q-10,14 -20,0 Z"/><path transform="translate(60,160)" d="M0,0 q10,-14 20,0 q-10,14 -20,0 Z"/>
+</svg><div class="blase l" style="left:58%;top:0%;width:50mm">Allah hat gesagt: Ich soll kühl sein!</div></div>
+  <p class="text">Die Leute warfen Ibrāhīm in ein großes Feuer. Aber Allah sagte zum Feuer: Sei kühl und sicher für Ibrāhīm! Und das Feuer tat ihm nichts.</p>
+  <div class="frage">Male das Feuer und die Blumen bunt aus.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">5</div><div><div class="klein">Geschichte 5 von 15</div><h1>Die Quelle Zamzam</h1></div></div>
+  <div class="ar">زَمْزَمُ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M0,190 C30,120 80,110 120,190"/>
+  <path d="M280,190 C310,110 360,120 400,190"/>
+  <text x="38" y="178" font-size="16" fill="#111" stroke="none" font-family="Schrift">aṣ-Ṣafā</text>
+  <text x="310" y="178" font-size="16" fill="#111" stroke="none" font-family="Schrift">al-Marwa</text>
+  <ellipse cx="200" cy="240" rx="70" ry="18"/>
+  <path d="M130,240 v22 a70,18 0 0 0 140,0 v-22"/>
+  <path d="M200,232 C190,200 185,185 200,165 C215,185 210,200 200,232 Z"/>
+  <path d="M175,228 q-20,-30 -5,-50"/><path d="M225,228 q20,-30 5,-50"/>
+  <path transform="translate(160,150)" d="M0,0 C-6,10 -6,16 0,16 C6,16 6,10 0,0 Z"/><path transform="translate(240,150)" d="M0,0 C-6,10 -6,16 0,16 C6,16 6,10 0,0 Z"/><path transform="translate(200,130)" d="M0,0 C-6,10 -6,16 0,16 C6,16 6,10 0,0 Z"/><path transform="translate(140,190)" d="M0,0 C-6,10 -6,16 0,16 C6,16 6,10 0,0 Z"/><path transform="translate(260,190)" d="M0,0 C-6,10 -6,16 0,16 C6,16 6,10 0,0 Z"/>
+  <path d="M0,280 C120,270 280,290 400,278"/>
+  <circle cx="200" cy="55" r="26"/>
+  <path transform="translate(120,70) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/><path transform="translate(300,60) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/>
+</svg><div class="blase r" style="left:2%;top:0%;width:48mm">Zamzam! Allah schenkt Wasser in der Wüste!</div></div>
+  <p class="text">Hāǧar lief siebenmal zwischen den Hügeln aṣ-Ṣafā und al-Marwa. Da ließ Allah eine Quelle sprudeln: Zamzam. Bis heute trinken die Pilger davon.</p>
+  <div class="frage">Wie oft lief Hāǧar hin und her? Male sieben Tropfen.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">6</div><div><div class="klein">Geschichte 6 von 15</div><h1>Der Traum und der Brunnen</h1></div></div>
+  <div class="ar">رُؤْيَا يُوسُفَ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <polygon points="60.0,31.0 62.4,36.7 68.6,37.2 63.9,41.3 65.3,47.3 60.0,44.0 54.7,47.3 56.1,41.3 51.4,37.2 57.6,36.7"/><polygon points="110.0,61.0 112.4,66.7 118.6,67.2 113.9,71.3 115.3,77.3 110.0,74.0 104.7,77.3 106.1,71.3 101.4,67.2 107.6,66.7"/><polygon points="160.0,26.0 162.4,31.7 168.6,32.2 163.9,36.3 165.3,42.3 160.0,39.0 154.7,42.3 156.1,36.3 151.4,32.2 157.6,31.7"/><polygon points="210.0,51.0 212.4,56.7 218.6,57.2 213.9,61.3 215.3,67.3 210.0,64.0 204.7,67.3 206.1,61.3 201.4,57.2 207.6,56.7"/><polygon points="255.0,21.0 257.4,26.7 263.6,27.2 258.9,31.3 260.3,37.3 255.0,34.0 249.7,37.3 251.1,31.3 246.4,27.2 252.6,26.7"/><polygon points="300.0,56.0 302.4,61.7 308.6,62.2 303.9,66.3 305.3,72.3 300.0,69.0 294.7,72.3 296.1,66.3 291.4,62.2 297.6,61.7"/><polygon points="350.0,31.0 352.4,36.7 358.6,37.2 353.9,41.3 355.3,47.3 350.0,44.0 344.7,47.3 346.1,41.3 341.4,37.2 347.6,36.7"/><polygon points="80.0,93.0 81.9,97.5 86.7,97.8 83.0,101.0 84.1,105.7 80.0,103.2 75.9,105.7 77.0,101.0 73.3,97.8 78.1,97.5"/><polygon points="185.0,93.0 186.9,97.5 191.7,97.8 188.0,101.0 189.1,105.7 185.0,103.2 180.9,105.7 182.0,101.0 178.3,97.8 183.1,97.5"/><polygon points="280.0,93.0 281.9,97.5 286.7,97.8 283.0,101.0 284.1,105.7 280.0,103.2 275.9,105.7 277.0,101.0 273.3,97.8 278.1,97.5"/><polygon points="370.0,88.0 371.9,92.5 376.7,92.8 373.0,96.0 374.1,100.7 370.0,98.2 365.9,100.7 367.0,96.0 363.3,92.8 368.1,92.5"/>
+  <path d="M45.4,132 A18,18 0 1 0 45.4,168 A14.040000000000001,14.040000000000001 0 1 1 45.4,132 Z"/>
+  <circle cx="365" cy="160" r="20"/>
+  <ellipse cx="200" cy="200" rx="80" ry="18"/>
+  <path d="M120,200 v55 a80,18 0 0 0 160,0 v-55"/>
+  <path d="M130,222 h30 v14 h-30 Z"/><path d="M170,228 h30 v14 h-30 Z"/><path d="M210,228 h30 v14 h-30 Z"/><path d="M250,222 h30 v14 h-30 Z"/><path d="M150,248 h30 v14 h-30 Z"/><path d="M195,252 h30 v14 h-30 Z"/><path d="M240,248 h30 v14 h-30 Z"/>
+  <line x1="135" y1="200" x2="135" y2="130"/><line x1="265" y1="200" x2="265" y2="130"/>
+  <polygon points="115,135 200,105 285,135"/>
+  <line x1="135" y1="150" x2="265" y2="150"/>
+  <line x1="200" y1="150" x2="200" y2="175"/>
+  <path d="M188,175 h24 l-4,20 h-16 Z"/>
+  <path d="M0,282 C120,272 280,292 400,280"/>
+</svg><div class="blase or leer" style="left:70%;top:64%;width:42mm"></div></div>
+  <p class="text">Yūsuf träumte von elf Sternen, der Sonne und dem Mond. Seine Brüder waren neidisch und warfen ihn in einen Brunnen. Aber Allah ließ ihn nicht allein.</p>
+  <div class="frage">Was sagt die Sonne zu den Sternen? Zähle die Sterne: Sind es elf?</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">7</div><div><div class="klein">Geschichte 7 von 15</div><h1>Im Bauch des großen Fisches</h1></div></div>
+  <div class="ar">يُونُسُ فِي بَطْنِ الْحُوتِ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="340" cy="55" r="26"/>
+  <path transform="translate(250,40) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/><path transform="translate(290,30) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/>
+  <path d="M40,160 C60,95 170,80 250,110 C290,125 315,150 325,165 L375,125 C370,160 370,180 380,215 L325,180 C300,215 230,235 160,225 C90,218 45,200 40,160 Z"/>
+  <circle cx="95" cy="140" r="7"/><circle cx="97" cy="140" r="2" fill="#111"/>
+  <path d="M42,170 q30,12 70,4"/>
+  <path d="M150,200 q30,30 60,8"/>
+  <path d="M175,100 q10,-25 0,-45 M190,98 q20,-22 18,-50 M160,104 q-10,-25 2,-44"/>
+  <path d="M200,150 q10,-10 20,0" /><path d="M230,165 q10,-10 20,0" /><path d="M250,140 q10,-10 20,0" /><path d="M270,170 q10,-10 20,0" />
+  <path d="M0,95 q10.0,-8 20.0,0 t20.0,0"/><path d="M0,240 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0"/><path d="M0,262 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0 q12.5,-10 25.0,0 t25.0,0"/><path d="M0,284 q12.5,-8 25.0,0 t25.0,0 q12.5,-8 25.0,0 t25.0,0 q12.5,-8 25.0,0 t25.0,0 q12.5,-8 25.0,0 t25.0,0 q12.5,-8 25.0,0 t25.0,0 q12.5,-8 25.0,0 t25.0,0 q12.5,-8 25.0,0 t25.0,0 q12.5,-8 25.0,0 t25.0,0"/>
+</svg><div class="blase r" style="left:4%;top:0%;width:50mm">Ich höre jemanden, der Allah preist!</div></div>
+  <p class="text">Yūnus war im Bauch eines großen Fisches. Im Dunkeln betete er: Lā ilāha illā Anta, subḥānaka, innī kuntu mina ẓ-ẓālimīn. Und Allah rettete ihn.</p>
+  <div class="frage">Male das Meer blau und den Fisch in deiner Lieblingsfarbe.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">8</div><div><div class="klein">Geschichte 8 von 15</div><h1>Der Korb auf dem Nil</h1></div></div>
+  <div class="ar">تَابُوتُ مُوسَى</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <polygon points="240,40 400,40 400,120 240,120"/>
+  <rect x="262" y="60" width="16" height="60"/><rect x="302" y="60" width="16" height="60"/><rect x="342" y="60" width="16" height="60"/><rect x="380" y="60" width="16" height="60"/>
+  <polygon points="230,40 320,10 410,40"/>
+  <path d="M0,150 C100,140 300,160 400,148"/>
+  <path d="M0,185 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0"/><path d="M0,225 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0"/><path d="M0,265 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0 q11.5,-8 23.0,0 t23.0,0"/>
+  <path d="M120,195 C130,225 260,225 270,195 Z"/>
+  <path d="M120,195 C150,180 240,180 270,195"/>
+  <line x1="140" y1="196" x2="144" y2="217"/><line x1="156" y1="196" x2="160" y2="217"/><line x1="172" y1="196" x2="176" y2="217"/><line x1="188" y1="196" x2="192" y2="217"/><line x1="204" y1="196" x2="208" y2="217"/><line x1="220" y1="196" x2="224" y2="217"/><line x1="236" y1="196" x2="240" y2="217"/><line x1="252" y1="196" x2="256" y2="217"/>
+  <path d="M130,205 h130"/>
+  <path d="M30,200 C26,150 34,120 28,90"/><ellipse cx="28" cy="85" rx="5" ry="14"/><path d="M55,200 C51,150 59,120 53,90"/><ellipse cx="53" cy="85" rx="5" ry="14"/><path d="M80,200 C76,150 84,120 78,90"/><ellipse cx="78" cy="85" rx="5" ry="14"/><path d="M340,200 C336,150 344,120 338,90"/><ellipse cx="338" cy="85" rx="5" ry="14"/><path d="M365,200 C361,150 369,120 363,90"/><ellipse cx="363" cy="85" rx="5" ry="14"/>
+</svg><div class="blase l" style="left:26%;top:28%;width:46mm">Ich trage etwas ganz Wertvolles!</div></div>
+  <p class="text">Die Mutter von Mūsā legte ihr Baby in einen Korb auf den Fluss, so wie Allah es ihr gesagt hatte. Der Korb schwamm bis zum Palast.</p>
+  <div class="frage">Was ist im Korb? Erzähle die Geschichte.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">9</div><div><div class="klein">Geschichte 9 von 15</div><h1>Das Meer teilt sich</h1></div></div>
+  <div class="ar">انْفِلَاقُ الْبَحْرِ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M0,40 C40,30 60,60 90,45 C110,90 120,180 135,290 L0,290 Z"/>
+  <path d="M400,40 C360,30 340,60 310,45 C290,90 280,180 265,290 L400,290 Z"/>
+  <path d="M10,90 q12,-10 24,0 t24,0"/><path d="M20,140 q12,-10 24,0 t24,0"/><path d="M15,190 q12,-10 24,0 t24,0"/><path d="M30,240 q12,-10 24,0 t24,0"/><path d="M300,90 q12,-10 24,0 t24,0"/><path d="M320,140 q12,-10 24,0 t24,0"/><path d="M325,190 q12,-10 24,0 t24,0"/><path d="M300,240 q12,-10 24,0 t24,0"/>
+  <path d="M150,290 L185,60 M250,290 L215,60"/>
+  <ellipse cx="190" cy="260" rx="5" ry="8"/><ellipse cx="210" cy="235" rx="5" ry="8"/><ellipse cx="195" cy="205" rx="5" ry="8"/><ellipse cx="207" cy="180" rx="5" ry="8"/><ellipse cx="198" cy="155" rx="5" ry="8"/><ellipse cx="205" cy="130" rx="5" ry="8"/><ellipse cx="200" cy="105" rx="5" ry="8"/>
+  <path transform="translate(60,20) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/><path transform="translate(340,18) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/>
+</svg><div class="blase r leer" style="left:34%;top:0%;width:36mm"></div></div>
+  <p class="text">Vor Mūsā und seinem Volk war das Meer, hinter ihnen Firʿaun. Mūsā sagte: Mein Herr ist mit mir! Allah teilte das Meer, und sie gingen trocken hindurch.</p>
+  <div class="frage">Was würde das Meer sagen? Folge den Fußspuren mit dem Finger.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">10</div><div><div class="klein">Geschichte 10 von 15</div><h1>Die kluge Ameise</h1></div></div>
+  <div class="ar">النَّمْلَةُ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M0,250 C60,250 90,160 160,150 C230,160 260,250 400,250"/>
+  <ellipse cx="160" cy="175" rx="14" ry="9"/><ellipse cx="120" cy="215" rx="12" ry="8"/><ellipse cx="205" cy="210" rx="12" ry="8"/>
+  <g transform="translate(250,215) scale(1.6)">
+    <ellipse cx="0" cy="0" rx="10" ry="8"/><ellipse cx="20" cy="0" rx="9" ry="7"/><ellipse cx="44" cy="-2" rx="16" ry="11"/>
+    <path d="M-6,-6 q-10,-14 -4,-22 M-2,-7 q4,-16 12,-20"/>
+    <path d="M18,6 l-10,18 M22,6 l2,20 M26,5 l14,16 M18,-6 l-10,-14 M24,-6 l14,-12"/>
+    <circle cx="-4" cy="-2" r="1.5" fill="#111"/></g><g transform="translate(60,245) scale(1.2)">
+    <ellipse cx="0" cy="0" rx="10" ry="8"/><ellipse cx="20" cy="0" rx="9" ry="7"/><ellipse cx="44" cy="-2" rx="16" ry="11"/>
+    <path d="M-6,-6 q-10,-14 -4,-22 M-2,-7 q4,-16 12,-20"/>
+    <path d="M18,6 l-10,18 M22,6 l2,20 M26,5 l14,16 M18,-6 l-10,-14 M24,-6 l14,-12"/>
+    <circle cx="-4" cy="-2" r="1.5" fill="#111"/></g><g transform="translate(300,265) scale(1.1)">
+    <ellipse cx="0" cy="0" rx="10" ry="8"/><ellipse cx="20" cy="0" rx="9" ry="7"/><ellipse cx="44" cy="-2" rx="16" ry="11"/>
+    <path d="M-6,-6 q-10,-14 -4,-22 M-2,-7 q4,-16 12,-20"/>
+    <path d="M18,6 l-10,18 M22,6 l2,20 M26,5 l14,16 M18,-6 l-10,-14 M24,-6 l14,-12"/>
+    <circle cx="-4" cy="-2" r="1.5" fill="#111"/></g>
+  <path d="M0,285 C120,275 280,292 400,282"/>
+  <path d="M30,285 l-6,-24 M30,285 l4,-28 M30,285 l12,-20"/><path d="M370,285 l-6,-24 M370,285 l4,-28 M370,285 l12,-20"/><path d="M180,285 l-6,-24 M180,285 l4,-28 M180,285 l12,-20"/>
+  <circle cx="350" cy="50" r="24"/>
+</svg><div class="blase r" style="left:38%;top:28%;width:52mm">Ameisen, schnell in eure Häuser!</div></div>
+  <p class="text">Sulaimān zog mit seinem Heer durch ein Tal. Eine kleine Ameise rief: Ameisen, geht in eure Häuser, damit ihr nicht zertreten werdet! Sulaimān lächelte und dankte Allah.</p>
+  <div class="frage">Male noch mehr Ameisen auf die Seite.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">11</div><div><div class="klein">Geschichte 11 von 15</div><h1>Der Wiedehopf</h1></div></div>
+  <div class="ar">الْهُدْهُدُ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M0,230 C100,215 220,240 400,225"/>
+  <path d="M60,235 C120,215 260,212 360,200"/>
+  <path transform="translate(90,222)" d="M0,0 q14,-16 30,-4 q-14,14 -30,4 Z"/><path transform="translate(170,212)" d="M0,0 q14,-16 30,-4 q-14,14 -30,4 Z"/><path transform="translate(250,206)" d="M0,0 q14,-16 30,-4 q-14,14 -30,4 Z"/><path transform="translate(320,200)" d="M0,0 q14,-16 30,-4 q-14,14 -30,4 Z"/>
+  <path d="M150,205 C140,150 180,110 230,115 C270,118 300,150 300,175 C300,195 280,205 255,205 Z"/>
+  <path d="M215,150 C240,160 265,170 290,170"/>
+  <path d="M220,170 q30,10 60,4"/><path d="M230,185 q25,8 50,2"/>
+  <path d="M300,170 L360,190 L350,165 L360,150 L300,160"/>
+  <circle cx="175" cy="125" r="22"/>
+  <circle cx="168" cy="120" r="3" fill="#111"/>
+  <path d="M155,130 C130,140 110,150 92,158 C112,147 132,138 154,124"/>
+  <path d="M175,103 l-18,-38 l14,5 l2,-30 l10,26 l8,-30 l6,32 l14,-22 l-4,34 l16,-12 l-14,36"/>
+  <path d="M200,205 l-6,22 M235,205 l4,22"/>
+  <polygon points="300.0,31.0 302.4,36.7 308.6,37.2 303.9,41.3 305.3,47.3 300.0,44.0 294.7,47.3 296.1,41.3 291.4,37.2 297.6,36.7"/><polygon points="370.0,81.0 372.4,86.7 378.6,87.2 373.9,91.3 375.3,97.3 370.0,94.0 364.7,97.3 366.1,91.3 361.4,87.2 367.6,86.7"/>
+</svg><div class="blase r" style="left:2%;top:4%;width:52mm">Ich bringe dir sichere Nachricht aus Sabaʾ!</div></div>
+  <p class="text">Der Wiedehopf kam zu Sulaimān und sagte: Ich habe ein Land gesehen, dort beten die Menschen die Sonne an. Der kleine Vogel wusste: Nur Allah wird angebetet!</p>
+  <div class="frage">Der Wiedehopf hat eine Krone aus Federn. Male sie bunt!</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">12</div><div><div class="klein">Geschichte 12 von 15</div><h1>Die Palme von Maryam</h1></div></div>
+  <div class="ar">نَخْلَةُ مَرْيَمَ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M190,280 C195,220 200,160 205,105 L218,105 C214,160 212,220 214,280 Z"/>
+  <line x1="192.0" y1="260" x2="214.0" y2="256"/><line x1="192.5" y1="240" x2="213.8" y2="236"/><line x1="193.0" y1="220" x2="213.6" y2="216"/><line x1="193.5" y1="200" x2="213.4" y2="196"/><line x1="194.0" y1="180" x2="213.2" y2="176"/><line x1="194.5" y1="160" x2="213.0" y2="156"/><line x1="195.0" y1="140" x2="212.8" y2="136"/><line x1="195.5" y1="120" x2="212.6" y2="116"/>
+  <path d="M210,105 C170,70 120,70 70,110 C120,95 160,95 210,105"/>
+  <path d="M210,105 C250,70 300,70 350,110 C300,95 260,95 210,105"/>
+  <path d="M210,105 C180,60 160,40 110,40 C150,55 180,75 210,105"/>
+  <path d="M210,105 C240,60 260,40 310,40 C270,55 240,75 210,105"/>
+  <path d="M210,105 C200,60 205,35 215,20 C215,50 214,80 210,105"/>
+  <ellipse cx="195" cy="118" rx="5" ry="7"/><ellipse cx="205" cy="124" rx="5" ry="7"/><ellipse cx="215" cy="120" rx="5" ry="7"/><ellipse cx="225" cy="116" rx="5" ry="7"/><ellipse cx="200" cy="132" rx="5" ry="7"/><ellipse cx="212" cy="134" rx="5" ry="7"/><ellipse cx="222" cy="128" rx="5" ry="7"/>
+  <path d="M0,240 C60,230 120,250 170,245"/>
+  <path d="M250,250 C300,240 350,260 400,250"/>
+  <path d="M0,275 C80,262 140,290 200,282 S330,262 400,276"/>
+  <path d="M10,260 q20,-8 40,0 t40,0 M290,268 q20,-8 40,0 t40,0"/>
+</svg><div class="blase ol leer" style="left:66%;top:44%;width:42mm"></div></div>
+  <p class="text">Unter einer Palme kam ʿĪsā auf die Welt. Allah ließ frische Datteln von der Palme fallen und einen kleinen Bach fließen.</p>
+  <div class="frage">Was sagt die Palme? Wie viele Datteln hängen an ihr?</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">13</div><div><div class="klein">Geschichte 13 von 15</div><h1>Die Höhle Ḥirāʾ</h1></div></div>
+  <div class="ar">غَارُ حِرَاءٍ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M336.6,33 A22,22 0 1 0 336.6,77 A17.16,17.16 0 1 1 336.6,33 Z"/><polygon points="260.0,31.0 262.4,36.7 268.6,37.2 263.9,41.3 265.3,47.3 260.0,44.0 254.7,47.3 256.1,41.3 251.4,37.2 257.6,36.7"/><polygon points="60.0,37.0 62.1,42.1 67.6,42.5 63.4,46.1 64.7,51.5 60.0,48.6 55.3,51.5 56.6,46.1 52.4,42.5 57.9,42.1"/><polygon points="120.0,74.0 121.6,77.8 125.7,78.1 122.6,80.8 123.5,84.9 120.0,82.7 116.5,84.9 117.4,80.8 114.3,78.1 118.4,77.8"/><polygon points="370.0,114.0 371.6,117.8 375.7,118.1 372.6,120.8 373.5,124.9 370.0,122.7 366.5,124.9 367.4,120.8 364.3,118.1 368.4,117.8"/>
+  <path d="M0,280 L70,180 L110,200 L190,70 L250,150 L290,120 L400,280"/>
+  <path d="M175,150 C170,125 195,112 210,125 C222,135 222,152 216,160 L178,160 Z"/>
+  <path d="M110,200 L130,230 M250,150 L240,190 M290,120 L320,175"/>
+  <path d="M0,285 L400,285"/>
+</svg></div>
+  <p class="text">In dieser Höhle auf dem Berg kam der Engel Ǧibrīl zum ersten Mal zu unserem Propheten ﷺ und sagte: Lies! Das waren die ersten Worte des Qurʾān.</p>
+  <div class="frage">Male die Sterne gelb und den Berg braun.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">14</div><div><div class="klein">Geschichte 14 von 15</div><h1>Die Moschee in Medina</h1></div></div>
+  <div class="ar">الْمَسْجِدُ النَّبَوِيُّ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="80" y="150" width="240" height="110"/>
+  <path d="M140,150 C140,95 260,95 260,150"/>
+  <line x1="200" y1="102" x2="200" y2="80"/><path d="M202.7,61 A9,9 0 1 0 202.7,79 A7.0200000000000005,7.0200000000000005 0 1 1 202.7,61 Z"/>
+  <rect x="330" y="80" width="28" height="180"/>
+  <polygon points="325,80 344,45 363,80"/>
+  <rect x="326" y="120" width="36" height="8"/>
+  <path d="M178,260 v-50 a22,22 0 0 1 44,0 v50"/>
+  <path d="M100,230 v-30 a12,12 0 0 1 24,0 v30 Z"/><path d="M260,230 v-30 a12,12 0 0 1 24,0 v30 Z"/>
+  <g transform="translate(30,0)"><path d="M0,260 C2,220 3,190 5,160 L13,160 C12,190 12,220 14,260 Z"/><path d="M9,160 C-10,140 -30,140 -45,152 M9,160 C28,140 48,140 63,152 M9,160 C0,135 -10,128 -25,125 M9,160 C18,135 28,128 43,125"/></g>
+  <path d="M0,268 L400,268"/>
+  <circle cx="90" cy="50" r="22"/>
+</svg><div class="blase r" style="left:54%;top:1%;width:44mm">Kommt zum Gebet!</div></div>
+  <p class="text">In Medina baute der Prophet ﷺ mit seinen Gefährten die Moschee. Dort beteten sie zusammen. Bilāl rief zum Gebet.</p>
+  <div class="frage">Male das Dach, die Tür und die Palme aus.</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">15</div><div><div class="klein">Geschichte 15 von 15</div><h1>Die Kaʿba ist frei</h1></div></div>
+  <div class="ar">جَاءَ الْحَقُّ</div>
+  <div class="bild"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="translate(60,20) scale(1.0)">
+  <polygon points="40,80 160,50 260,80 140,115"/>
+  <polygon points="40,80 140,115 140,245 40,205"/>
+  <polygon points="140,115 260,80 260,210 140,245"/>
+  <polyline points="40,108 140,145 260,108"/>
+  <polyline points="40,122 140,160 260,122"/>
+  <path d="M190,190 L190,140 L215,133 L215,183 Z"/>
+</g>
+  <path d="M0,268 L400,268"/>
+  <path d="M20,268 l6,-18 l6,18" /><path d="M345,268 l6,-18 l6,18" /><path d="M370,268 l6,-18 l6,18" />
+  <path transform="translate(330,50) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/><path transform="translate(360,70) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/><path transform="translate(30,60) scale(1)" d="M-14,0 q7,-9 14,0 q7,-9 14,0"/>
+</svg><div class="blase l leer" style="left:2%;top:0%;width:44mm"></div></div>
+  <p class="text">Der Prophet ﷺ kam zurück nach Mekka und entfernte alle Götzen von der Kaʿba. Er sagte: Die Wahrheit ist gekommen! Seitdem wird hier nur Allah angebetet.</p>
+  <div class="frage">Was sagt der Vogel über der Kaʿba?</div>
+  <div class="schreib-l">Das habe ich gelernt</div>
+  <div class="schreib"></div>
+</section><section class="seite">
+  <div class="kopf"><div class="kreis">★</div><div><div class="klein">Jetzt bist du dran</div><h1>Meine Lieblingsgeschichte</h1></div></div>
+  <p class="text">Welche Geschichte hat dir am besten gefallen? Male einen Ort, ein Tier oder einen Gegenstand aus dieser Geschichte. Denk daran: Wir malen keine Propheten.</p>
+  <div class="bild" style="margin-top:4mm"></div>
+  <p class="text">Meine Lieblingsgeschichte ist die Geschichte von</p>
+  <div class="feld" style="margin:0 4mm"></div>
+  <p class="text">Das habe ich daraus gelernt:</p>
+  <div class="feld" style="margin:0 4mm"></div>
+</section>
+<section class="seite" style="justify-content:center;text-align:center">
+  <div class="ar" style="font-size:42pt">بَارَكَ اللَّهُ فِيكَ</div>
+  <h1 style="font-size:40pt;color:#0c3a2b;margin:0">Urkunde</h1>
+  <p class="text" style="font-size:18pt;text-align:center">Hiermit bestätigen wir, dass</p>
+  <div class="feld" style="margin:4mm 30mm"></div>
+  <p class="text" style="font-size:18pt;text-align:center">alle 15 Geschichten der Propheten<br>gehört, ausgemalt und erzählt hat.</p>
+  <div class="bild" style="flex:none;height:75mm;margin:8mm 45mm;border:none"><svg viewBox="0 0 400 300" width="100%" height="100%" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(50,20) scale(1.0)">
+  <polygon points="40,80 160,50 260,80 140,115"/>
+  <polygon points="40,80 140,115 140,245 40,205"/>
+  <polygon points="140,115 260,80 260,210 140,245"/>
+  <polyline points="40,108 140,145 260,108"/>
+  <polyline points="40,122 140,160 260,122"/>
+  <path d="M190,190 L190,140 L215,133 L215,183 Z"/>
+</g></svg></div>
+  <div class="frage" style="justify-content:space-between;margin:10mm 20mm 0;font-weight:400"><span>Datum: ____________</span><span>Lehrer/in: ________________</span></div>
+  <p class="text" style="text-align:center;margin-top:12mm;font-size:11pt;letter-spacing:.2em;text-transform:uppercase;color:#3d6b56">DEEN Bildungszentrum e.V.</p>
+</section></body></html>
