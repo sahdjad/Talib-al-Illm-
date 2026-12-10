@@ -1,0 +1,203 @@
+% ============================================================
+% DBZ-Buchreihen – gemeinsame Präambel für alle Reihen und Stufen
+%
+% Vor \input dieser Datei setzt die Treiberdatei:
+%   \def\PROJROOT{...}          Pfad zum Ordner buchreihen/
+%   \def\Buchformat{a5}         a5 (Hardcover, Lese-/Wissensbücher)
+%                               a4 (Softcover, Arbeitshefte, Malbücher)
+%   \def\ReiheName{Gebet}       Gebet | Tajweed | Propheten | Lesen
+%   \def\ReiheFarbe{ReiheGebet}
+%   \def\StufeName{Oberstufe}   Kinderband | Grundstufe | Mittelstufe | Oberstufe
+%   \def\StufeKlassen{Klasse 5--6}
+%   \def\StufeFarbe{StufeOber}
+%   \def\StufeGross{0}          1 = größere Schrift (Grundstufe, Kinderband)
+%
+% Reihenfolge der Pakete nicht ändern: polyglossia/bidi muss zuletzt
+% geladen werden (siehe Durus-al-Muhimmah-Vorlage).
+% ============================================================
+
+\usepackage{fontspec}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\input{\PROJROOT/styles/farben.tex}
+
+\usepackage{ifthen}
+\ifthenelse{\equal{\Buchformat}{a4}}{%
+  \usepackage[a4paper,inner=22mm,outer=16mm,top=20mm,bottom=20mm,headsep=6mm]{geometry}%
+}{%
+  % A5 Hardcover: etwas mehr Bundsteg, weil Hardcover nicht flach aufliegt
+  \usepackage[a5paper,inner=19mm,outer=13mm,top=17mm,bottom=17mm,headsep=5mm]{geometry}%
+}
+
+\usepackage{graphicx}
+\graphicspath{{\PROJROOT/assets/}}
+\usepackage{tikz}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{needspace}
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage[hidelinks,bookmarksopen=true]{hyperref}
+\usepackage{bookmark}
+\usepackage{ragged2e}
+
+% -- Sprachen (bidi ganz zuletzt) ----------------------------
+\usepackage{polyglossia}
+\setdefaultlanguage[spelling=new]{german}
+\setotherlanguage{arabic}
+
+% -- Schriften --------------------------------------------------
+% Fließtext: TeX Gyre Pagella (gut lesbar, auch im A5-Satz),
+% Überschriften/Kästen: TeX Gyre Heros, Arabisch: Amiri, Qurʾān: Amiri Quran.
+% Grund- und Kinderstufe bekommen eine größere, serifenlose Grundschrift.
+\ifthenelse{\equal{\StufeGross}{1}}{%
+  \setmainfont{TeX Gyre Heros}[Scale=1.0]%
+}{%
+  \setmainfont{TeX Gyre Pagella}%
+}
+\newfontfamily\headingfont{TeX Gyre Heros}
+\newfontfamily\arabicfont[Script=Arabic,Scale=1.15]{Amiri}
+\newfontfamily\quranfont[Script=Arabic,Scale=1.2]{Amiri Quran}
+
+\newcommand{\ar}[1]{{\arabicfont\RL{#1}}}
+\newcommand{\arbig}[1]{{\arabicfont\fontsize{20}{30}\selectfont\RL{#1}}}
+\newcommand{\quran}[1]{{\quranfont\RL{#1}}}
+\newcommand{\saw}{\ar{ﷺ}}
+\newcommand{\umschrift}[1]{\textit{#1}}
+
+\ifthenelse{\equal{\StufeGross}{1}}{%
+  \AtBeginDocument{\fontsize{12}{17}\selectfont}%
+}{%
+  \AtBeginDocument{\fontsize{10.5}{14.5}\selectfont}%
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55\baselineskip}
+\RaggedRight
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% -- Überschriften ------------------------------------------------
+\titleformat{\section}{\headingfont\Large\bfseries\color{\ReiheFarbe}}{}{0pt}{}
+\titleformat{\subsection}{\headingfont\large\bfseries\color{DarkGreen}}{}{0pt}{}
+\titleformat{\subsubsection}{\headingfont\normalsize\bfseries\color{\ReiheFarbe}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.2em}{0.6em}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.4em}
+\titlespacing*{\subsubsection}{0pt}{0.8em}{0.2em}
+
+% -- Kopf- und Fußzeile: Reihe und Stufe auf jeder Seite ------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[LE,RO]{\headingfont\footnotesize\color{MutedText}\ReiheName}
+\fancyhead[RE,LO]{\stufenmarke}
+\fancyfoot[C]{\headingfont\small\color{MutedText}\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\headingfont\small\color{MutedText}\thepage}}
+
+\newcommand{\stufenmarke}{%
+  \tikz[baseline=(t.base)]\node[fill=\StufeFarbe,text=white,rounded corners=1.5pt,
+    inner xsep=4pt,inner ysep=2pt,font=\headingfont\scriptsize\bfseries] (t)
+    {\StufeName\ \textperiodcentered\ \StufeKlassen};}
+
+% ============================================================
+% Kapitelkopf
+%   \kapitel{Nummer}{Titel}{Untertitel / Quelle}
+% ============================================================
+\newcommand{\kapitel}[3]{%
+  \clearpage
+  \thispagestyle{plain}
+  \begin{tcolorbox}[enhanced,colback=\ReiheFarbe,colframe=\ReiheFarbe,arc=3pt,
+      left=10pt,right=10pt,top=8pt,bottom=8pt,boxrule=0pt]
+    {\headingfont\small\color{white!85!\ReiheFarbe} KAPITEL #1 \hfill \stufenmarke}\\[2pt]
+    {\headingfont\LARGE\bfseries\color{white} #2}\\[1pt]
+    {\headingfont\small\color{white!80!\ReiheFarbe} #3}
+  \end{tcolorbox}
+  \phantomsection\addcontentsline{toc}{section}{#1\quad #2}%
+  \vspace{2pt}
+}
+
+% ============================================================
+% Feste Kästen – in allen Büchern gleich
+% ============================================================
+\tcbset{dbzkasten/.style={enhanced,breakable,arc=2pt,boxrule=0.8pt,before upper=\RaggedRight,
+  left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=9pt,after skip=9pt,
+  fonttitle=\headingfont\small\bfseries,coltitle=white,
+  attach boxed title to top left={xshift=6pt,yshift=-6pt},
+  boxed title style={arc=1.5pt,boxrule=0pt}}}
+
+% Lernziel: ein Satz, oben im Kapitel
+\newtcolorbox{lernziel}{dbzkasten,colback=LightBackground,colframe=\ReiheFarbe,
+  colbacktitle=\ReiheFarbe,title={Lernziel},top=9pt}
+
+% Merke: 2–3 Kernaussagen
+\newtcolorbox{merke}{dbzkasten,colback=AccentLight!18!white,colframe=KastenMerke,
+  colbacktitle=KastenMerke,title={Merke},top=9pt}
+
+% Beleg: Qurʾān oder Hadith mit Quelle.  \begin{beleg}{Quelle} ... \end{beleg}
+\newtcolorbox{beleg}[1]{dbzkasten,colback=LightBackground,colframe=KastenBeleg,
+  colbacktitle=KastenBeleg,title={Beleg},top=9pt,
+  after upper={\par\hfill{\headingfont\footnotesize\color{MutedText}#1}}}
+
+% Aufgabe(n)
+\newtcolorbox{aufgabe}[1][Aufgaben]{dbzkasten,colback=white,colframe=KastenAufgabe,
+  colbacktitle=KastenAufgabe,title={#1},top=9pt}
+
+% Hefteintrag: zum Abschreiben ins Heft
+\newtcolorbox{hefteintrag}{dbzkasten,colback=white,colframe=KastenHeft,
+  colbacktitle=KastenHeft,title={Hefteintrag},top=9pt,borderline={0.4pt}{2pt}{KastenHeft!40}}
+
+% Meinungsverschiedenheit (nur Oberstufe)
+\newtcolorbox{ikhtilaf}[1]{dbzkasten,colback=KastenIkhtilaf!6!white,colframe=KastenIkhtilaf,
+  colbacktitle=KastenIkhtilaf,title={Meinungsverschiedenheit: #1},top=9pt}
+
+% Isrāʾīliyyāt (nur Oberstufe, Prophetenreihe)
+\newtcolorbox{israiliyyat}{dbzkasten,colback=KastenIsrailiyyat!6!white,colframe=KastenIsrailiyyat,
+  colbacktitle=KastenIsrailiyyat,title={Isrāʾīliyyāt -- nicht gesichert},top=9pt}
+
+% Hinweis für Lehrkräfte oder Eltern
+\newtcolorbox{hinweis}[1][Hinweis]{dbzkasten,colback=white,colframe=MutedText!60,
+  colbacktitle=MutedText,title={#1},top=9pt}
+
+% Formel/Dhikr: Arabisch groß, Umschrift, Übersetzung
+%   \formel{arabisch}{Umschrift}{Übersetzung}
+\newcommand{\formel}[3]{%
+  \begin{center}
+    \arbig{#1}\\[2pt]
+    \umschrift{#2}\\
+    \enquote{#3}
+  \end{center}}
+\newcommand{\enquote}[1]{„#1“}
+
+% Wortschatz: \begin{wortschatz} \wort{arabisch}{Umschrift}{Bedeutung} ... \end{wortschatz}
+\newcommand{\wort}[3]{\ar{#1} & \umschrift{#2} & #3 \\}
+\newenvironment{wortschatz}{%
+  \par\needspace{5\baselineskip}%
+  {\headingfont\small\bfseries\color{\ReiheFarbe}Wortschatz}\par\vspace{-2pt}
+  \renewcommand{\arraystretch}{1.35}%
+  \begin{tabular}{@{}>{\raggedleft\arraybackslash}p{0.2\linewidth} >{\raggedright\arraybackslash}p{0.27\linewidth} >{\raggedright\arraybackslash}p{0.43\linewidth}@{}}
+  \toprule
+}{%
+  \bottomrule
+  \end{tabular}\par}
+
+% Lehrpunkt-Nummer aus dem Talḫīṣ von al-Albānī, z. B. \lp{35}
+\newcommand{\lp}[1]{{\headingfont\footnotesize\bfseries\color{\ReiheFarbe}(#1)}}
+
+% Abbildung mit Nummer
+%   \abb{Datei}{Breite}{Beschriftung}
+\newcommand{\abb}[3]{%
+  \begin{minipage}[t]{#2}\centering
+    \includegraphics[width=\linewidth]{#1}\\[-1pt]
+    {\headingfont\scriptsize\color{MutedText}#3}
+  \end{minipage}}
+
+% Schreiblinien für Aufgaben
+\newcommand{\linien}[1]{%
+  \par\foreach \i in {1,...,#1}{\vspace{7mm}\noindent\textcolor{MutedText!50}{\rule{\linewidth}{0.4pt}}\par}}
+
+% Ankreuzkästchen
+\newcommand{\kaestchen}{\raisebox{-1pt}{\tikz\draw[MutedText,line width=0.6pt] (0,0) rectangle (3.2mm,3.2mm);}}

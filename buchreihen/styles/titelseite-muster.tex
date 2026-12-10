@@ -1,0 +1,20 @@
+% Schlichte Titelseite für Musterkapitel (das richtige Cover kommt zum Schluss)
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[\ReiheFarbe] (current page.north west) rectangle ([yshift=-0.38\paperheight]current page.north east);
+  \fill[\StufeFarbe] ([yshift=-0.38\paperheight]current page.north west) rectangle ([yshift=-0.40\paperheight]current page.north east);
+\end{tikzpicture}
+\vspace*{0.05\textheight}
+\begin{center}
+  {\headingfont\small\color{white}DEEN BILDUNGSZENTRUM E.V.}\\[8mm]
+  {\headingfont\fontsize{26}{30}\selectfont\bfseries\color{white}\BuchTitel}\\[3mm]
+  {\headingfont\normalsize\color{white!85!\ReiheFarbe}\BuchUntertitel}
+\end{center}
+\vspace*{0.17\textheight}
+\begin{center}
+  {\headingfont\Large\bfseries\color{\StufeFarbe}\StufeName}\\[1mm]
+  {\headingfont\normalsize\color{MutedText}\StufeKlassen}\\[10mm]
+  {\headingfont\small\color{MutedText}MUSTERKAPITEL -- ENTWURF ZUR ABSTIMMUNG}\\[14mm]
+  \includegraphics[width=0.28\linewidth]{logo-deen.png}
+\end{center}
+\clearpage
