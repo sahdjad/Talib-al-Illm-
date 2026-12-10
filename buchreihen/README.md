@@ -7,14 +7,20 @@ Analyse der bisherigen Bücher und Gesamtplan: Claude Doc „DBZ Buchreihen: Ana
 
 Vier Reihen, jede in denselben Stufen:
 
-| Stufe | Klassen | Kennfarbe | Schrift |
-| --- | --- | --- | --- |
-| Kinderband (Malbuch) | ca. 8–9 Jahre | Orange | groß, serifenlos |
-| Grundstufe | 1–2 | Hellgrün | groß, serifenlos |
-| Mittelstufe | 3–4 | Petrol | Pagella 10,5 pt |
-| Oberstufe | 5–6 | Dunkelgrün | Pagella 10,5 pt |
+| Stufe | Klassen | Schrift |
+| --- | --- | --- |
+| Kinderband (Malbuch) | ca. 8–9 Jahre | groß, serifenlos |
+| Grundstufe | 1–2 | Heros 11 pt |
+| Mittelstufe | 3–4 | Pagella 10 pt |
+| Oberstufe | 5–6 | Pagella 10 pt |
 
-Reihen und Akzentfarben: Gebet (Tiefblau), Tajweed (Weinrot), Propheten und Sira (Sand/Gold), Lesen und Schreiben (DEEN-Grün).
+Reihen: Gebet, Tajweed, Propheten und Sira, Lesen und Schreiben.
+
+Gestaltungsregeln (Entscheidungen des Herausgebers):
+- Alle Bücher grün-weiß wie die bisherigen DBZ-Bücher: DEEN-Logo in der Kopfzeile, Überschriften als grünes Etikett. Keine eigenen Farben je Reihe oder Stufe.
+- Arabisch durchgehend in Mushaf-Schrift (Amiri Quran), keine Computerschrift.
+- Seiten kompakt füllen: Bilder neben dem Text, wenig Leerraum.
+- Kästen brechen nie über eine Seite um.
 
 Formate: Lese- und Wissensbücher (Gebet, Sira) A5 Hardcover; Arbeitshefte, Tajweed und Malbücher A4 Softcover.
 Umschalten in der Treiberdatei mit `\def\Buchformat{a5}` bzw. `{a4}`.
