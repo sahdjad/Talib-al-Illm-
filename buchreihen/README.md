@@ -5,10 +5,10 @@ Gesamtplan: Claude Doc „DBZ Buchreihen: Analyse und Strukturplan“.
 
 ## Gestaltung
 
-Im Stil der Bücher von Abu Aisha al-Kumasi (z. B. Šarḥ al-Fatwā al-Ḥamawiyyah):
+Je Stufe ein eigenes Thema auf gemeinsamer Basis (design/thema-*.css), alles grün-weiß: Oberstufe „Grünes Band“, Mittelstufe „Bogen“, Grundstufe „Seitenleiste mit Daumenregister“.
 
-- **Cover:** tiefgrün mit Mandala und goldenem Ring, arabischer Titel in der Mitte, Titel in Cormorant Garamond, Stufe in Kapitälchen
-- **Innen:** weißes Papier, Text in EB Garamond, Überschriften in Cormorant Garamond (Grün), Gold für Nummern, Labels, Kolumnentitel und Ornament
+- **Cover:** je Stufe nach Thema (Band, Mihrab-Bogen, Seitenleiste); arabischer Titel in Mushaf-Schrift
+- **Innen:** weißes Papier, Text in EB Garamond, Überschriften in Cormorant Garamond (Grün)
 - **Arabisch:** durchgehend in Mushaf-Schrift (Amiri Quran), keine Computerschrift
 - **Kästen:** Beleg (hellgrün, Arabisch zentriert, Quelle rechts), Merke und Hefteintrag (Creme mit Goldrand), Meinungsverschiedenheit (weiß mit grüner Oberkante, nur Oberstufe), Aufgaben (weiß, grüner Rand), Wortschatz (Tabelle). Kästen brechen nie über eine Seite um.
 - **Stufen:** gleiche Gestaltung; die Grundstufe hat größere Schrift (12,5 pt statt 10,2 pt), linksbündig
@@ -19,7 +19,7 @@ Im Stil der Bücher von Abu Aisha al-Kumasi (z. B. Šarḥ al-Fatwā al-Ḥamawi
 ```
 buchreihen/
   design/dbz-buch.css      Designsystem (Seiten, Cover, Kästen, Schriften)
-  design/mandala.svg       Cover-Mandala, design/ornament.svg Trennornament
+  design/thema-*.css      Stufen-Themen; design/entwuerfe/ die 10 Layout-Entwürfe
   design/fonts/            Cormorant Garamond, EB Garamond, Amiri, Amiri Quran (SIL Open Font License)
   assets/                  Logo, Abbildungen je Reihe
   gebet/musterkapitel/     Musterkapitel in drei Stufen (HTML + PDF)

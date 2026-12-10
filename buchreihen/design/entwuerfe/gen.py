@@ -304,7 +304,8 @@ h2 .n{display:inline-block;width:6mm;height:6mm;line-height:6mm;border-radius:1.
 .merke{background:#f6f2e4;border:.4mm dashed var(--g2)}
 """)
 
-for key, (name, css) in V.items():
+if __name__=="__main__":
+ for key, (name, css) in V.items():
     html = f"""<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>{name}</title>
 <style>{BASE}{css}</style></head><body>{COVER}{INNEN}</body></html>"""
     (HERE / f"{key}.html").write_text(html)
