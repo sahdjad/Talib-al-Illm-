@@ -1,0 +1,50 @@
+<header class="kapitel-kopf"><div class="nr">Zu Beginn</div><h1>Vorwort</h1><div class="ar-titel">مُقَدِّمَةٌ</div></header>
+
+Alles Lob gebührt Allah, dem Herrn der Welten. Wir loben Ihn, bitten Ihn um Hilfe und um Vergebung. Möge Allah Frieden und Segen schenken Seinem Gesandten Muḥammad ﷺ, seiner Familie und all seinen Gefährten.
+
+Allah hat uns im Qurʾān viele Geschichten der Propheten erzählt. Er sagt: „Wir erzählen dir die schönste der Erzählungen“ (Yūsuf 12:3), und Er sagt: „In ihren Geschichten liegt wahrlich eine Lehre für die Verständigen“ (Yūsuf 12:111). Diese Geschichten sind keine Märchen. Sie sind die Wahrheit von Allah, und sie wurden uns erzählt, damit unser Herz fest wird, damit wir unseren Herrn kennenlernen und damit wir wissen, wie man Ihm dient.
+
+Dieses Buch beginnt beim Anfang: bei Allah, dem Schöpfer, bei Seinem Thron, der Feder, den Himmeln und der Erde, den Engeln und den Dschinn. Dann folgen die Propheten von Ādam {as} bis ʿĪsā {as}. Im dritten Teil lernst du das Leben unseres Propheten Muḥammad ﷺ kennen, von seiner Geburt bis zu seinem Tod.
+
+**Grundlage** ist das Werk *Qiṣaṣ al-Anbiyāʾ* des Imams Ibn Kaṯīr {rh} (gest. 774 n. H.), das aus seinem großen Geschichtswerk *al-Bidāya wa-n-Nihāya* stammt. Was im Qurʾān steht und was in der authentischen Sunna überliefert ist, steht an erster Stelle. Danach kommen die Erklärungen der Gefährten und der Salaf, also der ersten drei Generationen der Muslime, und der Gelehrten, die ihrem Weg gefolgt sind. Berichte aus den Büchern der Juden und Christen, die sogenannten *Israʾīliyyāt*, sind in eigenen Kästen gekennzeichnet, damit du lernst, Wahres von Unsicherem zu unterscheiden.
+
+Zwei Dinge sollst du aus jedem Kapitel mitnehmen: die **ʿAqīda**, also den richtigen Glauben an Allah, vor allem den *Tawḥīd*, und den **Manhaj**, also den richtigen Weg, die Religion zu verstehen und zu leben, so wie der Prophet ﷺ und seine Gefährten sie verstanden und gelebt haben. Beides ist in jedem Kapitel in eigenen Kästen herausgestellt.
+
+Wir bitten Allah, dass Er dieses Buch für die Schülerinnen und Schüler des DEEN Bildungszentrums nützlich macht und es aufrichtig für Sein edles Angesicht annimmt.
+
+<header class="kapitel-kopf"><div class="nr">Zu Beginn</div><h1>So arbeitest du mit diesem Buch</h1><div class="ar-titel">كَيْفَ تَسْتَفِيدُ مِنْ هَذَا الْكِتَابِ</div></header>
+
+Jedes Kapitel beginnt mit einem **Lernziel**. Danach liest du die Geschichte als zusammenhängenden Text. Dazwischen stehen Kästen. Jeder Kasten hat eine feste Bedeutung und ein eigenes Aussehen, damit du sofort erkennst, ob du einen Beleg, eine Erklärung oder einen unsicheren Bericht vor dir hast.
+
+<div class="legende">
+<div class="kasten koran"><span class="label">Qurʾān</span><p>Worte Allahs auf Arabisch mit deutscher Bedeutung und Angabe von Sūra und Āya.</p></div>
+<div class="kasten sunna"><span class="label">Sunna</span><p>Worte des Propheten ﷺ mit Angabe der Hadithsammlung. Eine Bewertung nennt immer den Gelehrten, von dem sie stammt.</p></div>
+<div class="kasten salaf"><span class="label">Aus den Worten der Salaf</span><p>Erklärungen der Gefährten, der Tābiʿūn und der Imame mit Quelle.</p></div>
+<div class="kasten aqida"><span class="label"><span class="sym"></span>ʿAqīda</span><p>Was du über Allah, Seine Namen und Eigenschaften und über das Verborgene glauben musst.</p></div>
+<div class="kasten manhaj"><span class="label"><span class="sym"></span>Manhaj</span><p>Der Weg der Propheten und der Salaf: wie man die Religion versteht, lebt und zu ihr einlädt.</p></div>
+<div class="kasten isr"><span class="label">Israʾīliyyāt · nur zur Kenntnis</span><p>Berichte aus den Überlieferungen der Kinder Israels, mit Bewertung. Sie sind kein Teil unseres Glaubens.</p></div>
+<div class="kasten ikhtilaf"><span class="label">Meinungsverschiedenheit</span><p>Fragen, in denen die Gelehrten verschiedene Ansichten haben, mit Abwägung.</p></div>
+<div class="kasten merke"><span class="label">Merke</span><p>Das Wichtigste des Kapitels zum Auswendiglernen und für dein Heft.</p></div>
+</div>
+
+### Wie man mit den Israʾīliyyāt umgeht
+
+Der Prophet ﷺ hat uns erlaubt, von den Kindern Israels zu berichten, aber er hat uns auch gelehrt, ihren Berichten nicht blind zu glauben.
+
+::: sunna
+ar: «بَلِّغُوا عَنِّي وَلَوْ آيَةً، وَحَدِّثُوا عَنْ بَنِي إِسْرائِيلَ وَلا حَرَجَ، وَمَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ»
+de: „Übermittelt von mir, und sei es nur ein Vers. Berichtet von den Kindern Israels, darin liegt nichts Verwerfliches. Und wer absichtlich über mich lügt, der soll seinen Platz im Feuer einnehmen.“
+q: al-Buḫārī, Kitāb Aḥādīṯ al-Anbiyāʾ, Nr. 3461
+:::
+
+::: sunna
+ar: «لَا تُصَدِّقُوا أَهْلَ الْكِتَابِ وَلَا تُكَذِّبُوهُمْ، وَقُولُوا: ﴿آمَنَّا بِاللّهِ وَمَآ أُنزِلَ﴾»
+de: „Glaubt den Leuten der Schrift nicht und erklärt sie nicht zu Lügnern, sondern sagt: ‚Wir glauben an Allah und an das, was herabgesandt wurde.‘“
+q: al-Buḫārī, Kitāb at-Tafsīr, Nr. 4485
+:::
+
+Die Gelehrten teilen die Israʾīliyyāt deshalb in **drei Gruppen**: (1) Was mit Qurʾān und Sunna übereinstimmt, das glauben wir wegen Qurʾān und Sunna. (2) Was Qurʾān und Sunna widerspricht, das lehnen wir ab. (3) Worüber Qurʾān und Sunna schweigen, das dürfen wir erzählen, aber wir glauben es nicht und leugnen es nicht. In diesem Buch steht bei jedem Israʾīliyyāt-Kasten, zu welcher Gruppe der Bericht gehört.
+
+::: najjar
+Zum Teil „Die Schöpfung“ wird das Buch von Aḥmad an-Naǧǧār über die Grundlagen der ʿAqīda eingearbeitet, sobald es vorliegt. Die Stellen sind mit diesem gepunkteten Kasten markiert.
+:::
