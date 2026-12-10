@@ -27,8 +27,8 @@ def inhalt(html):
     items = re.findall(r'<div class="nr">(.*?)</div>\s*<h1>(.*?)</h1>', html)
     li = "".join(f"<li><b>{n.replace('Kapitel ','')}</b>{t}</li>" for n,t in items)
     return li
-def muster_kap4():
-    s = (H/'musterkapitel/oberstufe.html').read_text()
+def muster_kap4(stufe="oberstufe"):
+    s = (H/f'musterkapitel/{stufe}.html').read_text()
     return s[s.index('<header class="kapitel-kopf">'):s.index('</body>')]
 
 def ober():
@@ -57,6 +57,41 @@ def ober():
     stufe = "Oberstufe · Klasse 5–6"
     html = kopf("Das Gebet des Propheten – Oberstufe", stufe, "ober") + '<body class="ober">\n' + cover(stufe) + titelei + teile + "</body></html>"
     (H/'oberstufe/gebet-oberstufe.html').write_text(html)
+
+def mittel():
+    teile = (H/'mittelstufe/kapitel.html').read_text().replace('<!--KAP4-->', muster_kap4('mittelstufe'))
+    titelei = f'''<section class="titelei">
+<h1>Liebe Schülerin, lieber Schüler</h1>
+<p>Der Prophet <span class="saw">ﷺ</span> sagte: „Betet, wie ihr mich beten seht“ (al-Buḫārī). In diesem Buch lernst du Schritt für Schritt, wie der Prophet <span class="saw">ﷺ</span> gebetet hat – von der Gebetsrichtung bis zum Salām. Wir folgen dabei der Beschreibung von Šayḫ al-Albānī <span class="ar">رحمه الله</span>, einem großen Gelehrten des Hadith.</p>
+<p>Lies jedes Kapitel mit deinem Lehrer, lerne die arabischen Worte auswendig und übe das Gebet zu Hause mit deiner Familie. Möge Allah dein Gebet annehmen!</p>
+<h1 style="margin-top:4mm">So arbeitest du mit diesem Buch</h1>
+<div class="kasten beleg"><span class="label">Beleg</span><p style="margin:0">Ein Vers oder Hadith auf Arabisch, mit Übersetzung und Quelle.</p></div>
+<div class="kasten hinweis"><span class="label">Gut zu wissen</span><p style="margin:0">Etwas Zusätzliches für Neugierige.</p></div>
+<div class="kasten merke"><span class="label">Merke</span><p style="margin:0">Das Wichtigste zum Wiederholen.</p></div>
+<div class="kasten aufgaben"><span class="label">Aufgaben</span><p style="margin:0">Übungen für den Unterricht und für zu Hause.</p></div>
+</section>
+<section class="titelei">
+<h1>Inhalt</h1>
+<ol class="inhalt-liste">{inhalt(teile)}</ol>
+</section>
+'''
+    stufe = "Mittelstufe · Klasse 3–4"
+    html = kopf("Das Gebet des Propheten – Mittelstufe", stufe, "mittel") + '<body class="mittel">\n' + cover(stufe) + titelei + teile + "</body></html>"
+    (H/'mittelstufe/gebet-mittelstufe.html').write_text(html)
+
+def grund():
+    teile = (H/'grundstufe/kapitel.html').read_text().replace('<!--KAP4-->', muster_kap4('grundstufe'))
+    titelei = f'''<section class="titelei">
+<h1>Assalāmu ʿalaykum!</h1>
+<p>Du lernst jetzt beten – so wie der Prophet <span class="saw">ﷺ</span> gebetet hat. Er hat gesagt: „Betet so, wie ihr mich beten seht.“</p>
+<p>In jedem Kapitel lernst du einen Schritt. Schau dir die Bilder genau an, lerne die arabischen Worte und mach alles mit deinem Lehrer und deinen Eltern nach. Möge Allah dich lieben und dein Gebet annehmen!</p>
+<h1 style="margin-top:4mm">Inhalt</h1>
+<ol class="inhalt-liste">{inhalt(teile)}</ol>
+</section>
+'''
+    stufe = "Grundstufe · Klasse 1–2"
+    html = kopf("Das Gebet des Propheten – Grundstufe", stufe, "grund") + '<body class="grund">\n' + cover(stufe) + titelei + teile + "</body></html>"
+    (H/'grundstufe/gebet-grundstufe.html').write_text(html)
 
 if __name__ == "__main__":
     import sys

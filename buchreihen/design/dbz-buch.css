@@ -147,8 +147,8 @@ h3 { font-family: "Schrift", "Mushaf"; font-weight: 700; color: var(--gruen-mitt
 
 /* Formel (Takbīr, Dhikr) */
 .formel { text-align: center; margin: 1mm 0 1.5mm; break-inside: avoid; }
-.formel .ar-zeile { font-size: 22pt; line-height: 1.35; color: var(--gruen-tief); display: block; }
-.formel .um { display: block; font-size: 10.5pt; color: var(--gruen-mittel); }
+.formel .ar-zeile { font-size: 22pt; line-height: 1.6; padding-bottom: .6mm; color: var(--gruen-tief); display: block; }
+.formel .um { display: block; margin-top: 1.2mm; font-size: 10.5pt; color: var(--gruen-mittel); }
 .formel .de { display: block; font-family: "Schrift", "Mushaf"; font-style: italic; font-size: 9.8pt; }
 
 /* Bilder */
@@ -168,7 +168,7 @@ figcaption { font-family: "Schrift", "Mushaf"; font-size: 7.8pt; letter-spacing:
 body.grund { --grund: 12pt; line-height: 1.45; text-align: left; hyphens: manual; }
 body.grund h2 { font-size: 13.5pt; }
 body.grund .kapitel-kopf h1 { font-size: 20pt; }
-body.grund .formel .ar-zeile { font-size: 30pt; }
+body.grund .formel .ar-zeile { font-size: 26pt; line-height: 1.7; }
 
 /* ---------- Buch: Kapitel beginnen auf neuer Seite ---------- */
 .kapitel-kopf { break-before: page; }
