@@ -1,5 +1,4 @@
 /* Grundstufe Kl. 1–2 · Entwurf 4 „Seitenleiste“ mit Daumenregister */
-@font-face { font-family: "Lato"; src: local("Lato Bold"), local("Lato-Bold"); font-weight: 700; }
 @page :right { margin-right: 17mm;
   @top-right-corner { content: ""; background: linear-gradient(to right, transparent 13mm, #0c3a2b 13mm); }
   @right-top { content: ""; background: linear-gradient(to right, transparent 13mm, #0c3a2b 13mm); }
@@ -17,21 +16,21 @@
 .cover { align-items: flex-start; text-align: left; padding: 28mm 14mm 0 46mm; }
 .cover .deko { display: block; position: absolute; left: 0; top: 0; bottom: 0; width: 34mm; background: var(--gruen-tief); }
 .cover .verlag { position: absolute; left: 17mm; bottom: 16mm; transform-origin: left bottom; transform: rotate(-90deg) translateY(4mm); white-space: nowrap;
-  color: #fff; font-family: "Cormorant"; letter-spacing: .3em; text-transform: uppercase; font-size: 9pt; }
-.cover .reihe { font-family: "Lato", sans-serif; font-weight: 700; font-size: 8pt; letter-spacing: .2em; text-transform: uppercase; color: var(--gruen); }
+  color: #fff; font-family: "Schrift"; letter-spacing: .3em; text-transform: uppercase; font-size: 9pt; }
+.cover .reihe { font-family: "Schrift"; font-weight: 700; font-size: 8pt; letter-spacing: .2em; text-transform: uppercase; color: var(--gruen); }
 .cover .titel-ar { font-size: 30pt; color: var(--gruen-tief); margin: 34mm 0 4mm; align-self: stretch; text-align: right; }
-.cover h1 { font-size: 28pt; line-height: 1.05; color: var(--gruen-tief); }
+.cover h1 { font-size: 24pt; font-weight: 700; line-height: 1.05; color: var(--gruen-tief); }
 .cover .sub { font-style: italic; margin-top: 4mm; font-size: 10pt; }
-.cover .stufe { position: absolute; bottom: 16mm; left: 46mm; font-family: "Lato", sans-serif; font-weight: 700; font-size: 9pt; letter-spacing: .08em; color: #fff; background: var(--gruen); padding: 1.5mm 3mm; }
+.cover .stufe { position: absolute; bottom: 16mm; left: 46mm; font-family: "Schrift"; font-weight: 700; font-size: 9pt; letter-spacing: .08em; color: #fff; background: var(--gruen); padding: 1.5mm 3mm; }
 
 /* Innen */
 .kapitel-kopf { text-align: left; }
-.kapitel-kopf .nr { font-family: "Lato", sans-serif; font-weight: 700; font-size: 8pt; letter-spacing: .2em; }
+.kapitel-kopf .nr { font-family: "Schrift"; font-weight: 700; font-size: 8pt; letter-spacing: .2em; }
 .kapitel-kopf .ar-titel { text-align: right; }
 .lernziel { text-align: left; margin-left: 0; margin-right: 0; }
-h2 { font-family: "Lato", sans-serif; font-weight: 700; font-size: 13pt !important; }
+h2 { font-family: "Schrift"; font-weight: 700; font-size: 12.5pt !important; }
 h2 .nr { background: var(--gruen-tief); color: #fff; min-width: 6.5mm; text-align: center; font-size: 11pt; border-radius: 1mm; }
-.kasten > .label, .wortschatz .label { font-family: "Lato", sans-serif; font-size: 7.5pt; letter-spacing: .18em; }
+.kasten > .label, .wortschatz .label { font-family: "Schrift"; font-size: 7.5pt; letter-spacing: .18em; }
 .beleg { border-left: 1mm solid var(--gruen-tief); border-radius: 0; }
 .merke, .heft { background: #fff; border: .3mm solid var(--gruen); border-radius: 0; }
 .aufgaben { border-radius: 0; }

@@ -2,12 +2,12 @@
 .cover { background: var(--gruen-tief); color: #fff; }
 .cover .deko { display: block; position: absolute; left: 24mm; right: 24mm; top: 24mm; height: 105mm; border: .4mm solid #fff; border-radius: 50mm 50mm 0 0; }
 .cover .deko2 { display: block; position: absolute; left: 27mm; right: 27mm; top: 27mm; height: 102mm; border: .2mm solid rgba(255,255,255,.6); border-bottom: none; border-radius: 47mm 47mm 0 0; }
-.cover .reihe { position: absolute; top: 58mm; left: 0; right: 0; font-family: "Cormorant"; letter-spacing: .3em; text-transform: uppercase; font-size: 8.5pt; opacity: .85; }
+.cover .reihe { position: absolute; top: 58mm; left: 0; right: 0; font-family: "Schrift"; letter-spacing: .3em; text-transform: uppercase; font-size: 8.5pt; opacity: .85; }
 .cover .titel-ar { position: absolute; top: 70mm; left: 30mm; right: 30mm; font-size: 30pt; }
-.cover h1 { position: absolute; top: 140mm; left: 16mm; right: 16mm; font-size: 23pt; }
+.cover h1 { position: absolute; top: 140mm; left: 16mm; right: 16mm; font-size: 20pt; font-weight: 700; }
 .cover .sub { position: absolute; top: 165mm; left: 16mm; right: 16mm; font-style: italic; font-size: 10pt; opacity: .85; }
-.cover .stufe { position: absolute; top: 177mm; left: 0; right: 0; font-family: "Cormorant"; font-size: 10pt; letter-spacing: .2em; text-transform: uppercase; }
-.cover .verlag { position: absolute; bottom: 10mm; left: 0; right: 0; font-family: "Cormorant"; font-size: 9pt; opacity: .75; }
+.cover .stufe { position: absolute; top: 177mm; left: 0; right: 0; font-family: "Schrift"; font-size: 10pt; letter-spacing: .2em; text-transform: uppercase; }
+.cover .verlag { position: absolute; bottom: 10mm; left: 0; right: 0; font-family: "Schrift"; font-size: 9pt; opacity: .75; }
 
 /* Kapitelkopf mit Bogen-Reiter */
 .kapitel-kopf .nr { display: inline-block; border: .3mm solid var(--gruen); border-bottom: none; border-radius: 6mm 6mm 0 0; padding: 1mm 5mm 0; }
